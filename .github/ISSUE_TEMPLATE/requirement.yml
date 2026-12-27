@@ -1,0 +1,35 @@
+name: Comment on a requirement or question
+description: Support, challenge or suggest a change
+title: "[Requirement number] "
+labels: [comment]
+body:
+  - type: input
+    id: number
+    attributes:
+      label: Requirement or question number
+      placeholder: "For example 2.3, S.4 or Q5"
+    validations:
+      required: true
+  - type: dropdown
+    id: view
+    attributes:
+      label: Your view
+      options: [Keep as it is, Keep with changes, Remove, Not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why?
+      description: An example from your own work helps most.
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: Suggested wording (optional)
+  - type: input
+    id: role
+    attributes:
+      label: Your role (optional)
+      placeholder: "For example teacher, researcher or developer"

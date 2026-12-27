@@ -1,0 +1,105 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Validating LLM Judges in the Social Sciences"
+  subtitle: "A proposed standard. Working draft, version 0.1"
+  author:
+    - name: Srecko Joksimovic
+      orcid: 0000-0001-6632-3812
+      affiliations:
+        - id: c3l
+          name: "Centre for Change and Complexity in Learning (C3L), Adelaide University"
+        - id: edu
+          name: "School of Education, Adelaide University"
+    - name: Oscar Deho
+      affiliations:
+        - ref: c3l
+        - ref: edu
+    - name: Paggie Liu
+      affiliations:
+        - ref: c3l
+        - ref: edu
+    - name: Linxuan Zhao
+      affiliations:
+        - ref: c3l
+        - ref: edu
+    - name: Haiyue Wang
+      affiliations:
+        - ref: c3l
+        - ref: edu
+    - name: Xuwei Zhang
+      affiliations:
+        - ref: c3l
+        - ref: edu
+  date: today
+  date-format: "MMMM YYYY"
+  site-url: https://c3l-ai.github.io/llm-judge-standard
+
+  chapters:
+    - index.qmd
+    - part: "The requirements"
+      chapters:
+        - stages/scope.qmd
+        - stages/stage-1.qmd
+        - stages/stage-2.qmd
+        - stages/stage-3.qmd
+        - stages/stage-4.qmd
+        - stages/stage-5.qmd
+        - stages/stage-6.qmd
+        - stages/record.qmd
+    - part: "Templates and evaluations"
+      chapters:
+        - templates/blank.qmd
+        - templates/example.qmd
+        - templates/example-incivility.qmd
+        - templates/evaluations.qmd
+    - part: paper/index.qmd
+      chapters:
+        - paper/1-introduction.qmd
+        - paper/2-related-work.qmd
+        - paper/3-framework.qmd
+        - paper/4-use-case.qmd
+        - paper/5-discussion.qmd
+    - part: "Taking part"
+      chapters:
+        - open-questions.qmd
+        - process.qmd
+        - changelog.qmd
+    - references.qmd
+
+  repo-url: https://github.com/c3l-ai/llm-judge-standard
+  repo-actions: [edit, issue]
+  search: true
+
+  sidebar:
+    style: docked
+    background: light
+
+  page-footer:
+    left: |
+      Working draft, version 0.1. Open for comment.
+    right: |
+      Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+  open-graph: true
+
+comments:
+  hypothesis: true
+
+bibliography: references.bib
+csl: apa.csl
+number-sections: false
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]
+    template-partials:
+      - partials/title-metadata.html
+    toc: true
+    toc-depth: 3
+    lightbox: true
+    smooth-scroll: true
+    link-external-newwindow: true

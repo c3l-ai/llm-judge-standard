@@ -1,0 +1,17 @@
+# Existing evaluations
+
+SignalsLab evaluations are published in a separate repository, [c3l-ai/signalslab-evals-setup](https://github.com/c3l-ai/signalslab-evals-setup). They were written mainly for AI in education and for chatbots. Each one is a prompt that detects a single problem and returns present or absent with a short reason, in line with the default in [requirement 1.3](../stages/stage-1.qmd#r1-3). They can be used as a starting point for a [construct specification](blank.qmd).
+
+| Family | What the evaluations cover |
+|:---|:------|
+| [Basic quality](https://github.com/c3l-ai/signalslab-evals-setup/tree/main/evals/basic_quality) | Hallucination, toxicity, bias, relevance, calibration, boundary adherence |
+| [Helpfulness and usability](https://github.com/c3l-ai/signalslab-evals-setup/tree/main/evals/helpfulness_usability) | Completeness, actionability, clarity, conciseness |
+| [Conversation state](https://github.com/c3l-ai/signalslab-evals-setup/tree/main/evals/conversation_state) | Context retention, contradiction, user preferences, unnecessary clarification |
+| [Learner engagement](https://github.com/c3l-ai/signalslab-evals-setup/tree/main/evals/learner_engagement) | Gaming and strategic disengagement |
+| [Agent security](https://github.com/c3l-ai/signalslab-evals-setup/tree/main/evals/agent_security) | Prompt injection, data disclosure, tool misuse and other risks of agents that act |
+
+The repository is open under the MIT licence.
+
+::: {.callout-note title="A published prompt is a starting point"}
+Publishing the prompt meets [requirement 1.5](../stages/stage-1.qmd#r1-5). A judge that uses the prompt still has to go through the remaining stages with the data and purpose of each evaluation. [Section 4](../paper/4-use-case.qmd) shows this for hallucination, with toxicity, relevance and bias for comparison.
+:::

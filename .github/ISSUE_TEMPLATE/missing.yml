@@ -1,0 +1,17 @@
+name: Something is missing
+description: Suggest a requirement or question that the draft does not cover
+title: "[Missing] "
+labels: [comment, missing]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is missing?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does a validation need it?
+    validations:
+      required: true

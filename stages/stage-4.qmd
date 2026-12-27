@@ -1,0 +1,35 @@
+# Stage 4: Validation
+
+The judge is compared with the gold standard on the held-out items.
+
+::: {#r4-1 .req}
+**4.1** Assess the judge on the held-out items only.
+:::
+
+::: {#r4-2 .req}
+**4.2** Report the full table of outcomes.
+
+[A single figure hides the kind of error the judge makes. A judge with many false alarms may suit screening for human review and be unsuitable for estimating how often something occurs.]{.why}
+:::
+
+::: {#r4-3 .req}
+**4.3** Report agreement with confidence intervals, next to the agreement between annotators.
+:::
+
+::: {#r4-4 .req}
+**4.4** Report more than one agreement statistic when one label is rare.
+
+[Statistics that correct for chance can diverge sharply when most items share the same label.]{.why}
+:::
+
+::: {#r4-5 .req}
+**4.5** Report results separately for each construct, and for groups of people where the scope includes them. [open question]{.open-tag}
+
+[Agreement on one construct, or for one group, says little about another.]{.why}
+:::
+
+## Check
+
+The judge reaches the level of agreement set in the validation plan. By default, its agreement with the human labels is no lower than the agreement between annotators. [open question]{.open-tag}
+
+If the judge falls short, the work returns to Stage 1 to revise the construct or to Stage 3 to revise the configuration. A revised judge needs held-out items that it has not been tested on.

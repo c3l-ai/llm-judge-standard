@@ -1,0 +1,37 @@
+# Scope declaration
+
+The scope declaration sets the boundaries of the evaluation before any construct is specified. It is completed once.
+
+::: {#s-1 .req}
+**S.1** State the data to be judged.
+
+[Evidence gathered on one kind of data does not transfer automatically to another. A judge validated on single AI responses has not been validated on conversations.]{.why}
+:::
+
+::: {#s-2 .req}
+**S.2** Name the constructs to be measured.
+
+[Each construct needs its own specification, gold standard and results.]{.why}
+:::
+
+::: {#s-3 .req}
+**S.3** State the purpose of the judgements, including any effect on the people involved. [open question]{.open-tag}
+
+[A judge used to explore a dataset may need less agreement than one that informs decisions about people.]{.why}
+:::
+
+::: {#s-4 .req}
+**S.4** State what is out of scope.
+
+[Readers need to know which claims the evaluation does not support.]{.why}
+:::
+
+::: {#s-5 .req}
+**S.5** State the type of judgement.
+
+[The current draft covers direct scoring of single items.]{.why}
+:::
+
+## Check
+
+A reader who was not involved can tell from the declaration whether a new dataset or use falls inside the evaluation.

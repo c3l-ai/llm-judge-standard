@@ -1,0 +1,14 @@
+# Versions
+
+## 0.1 (working draft) {.unnumbered}
+
+First public draft, open for comment.
+
+- Six stages, with a scope declaration and a validation record
+- Numbered requirements and a check for each stage
+- Blank templates and worked examples on cognitive engagement and incivility
+- Ten open questions
+- The full text of the paper
+- Links to existing SignalsLab evaluations
+
+Requirement numbers stay fixed within a version. When a requirement is removed, its number is not reused.

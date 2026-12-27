@@ -1,0 +1,55 @@
+# The framework at a glance {.unnumbered}
+
+LLM judges now label social media posts, code interview data and score student work. There is no agreed way of establishing when their judgements can be trusted. This framework treats a judge as a measurement instrument that has to be **valid**, **reliable** and **stable**.
+
+It opens with a scope declaration, moves through six stages and closes with a validation record. Each stage ends with a check that must pass before the next begins. A failed check returns the work to an earlier stage.
+
+![The six-stage framework. Colours show which of the three requirements each stage serves. Stacked cards mark the work completed separately for each construct. Select the figure to enlarge it.](figures/framework.svg){width="100%" fig-alt="Flow diagram. Scope declaration leads to Stage 1 construct specification, Stage 2 gold standard, Stage 3 measurement protocol, Stage 4 validation, Stage 5 reliability and Stage 6 stability, ending in a validation record. Dashed arrows return from Stages 4, 5 and 6 to earlier stages."}
+
+| Step | Serves | Check that must pass | Completed |
+|:--|:--|:----|:--|
+| [Scope declaration](stages/scope.qmd) | All three | A reader can tell what falls inside and outside the evaluation | Once |
+| [1. Construct specification](stages/stage-1.qmd) | Validity | Independent coders agree on the boundary cases | For each construct |
+| [2. Gold standard](stages/stage-2.qmd) | Validity | Human agreement is reported and held-out items are set aside | For each construct |
+| [3. Measurement protocol](stages/stage-3.qmd) | All three | The protocol and validation plan are fixed and dated | Once |
+| [4. Validation](stages/stage-4.qmd) | Validity | The judge meets the level of agreement set in the plan | For each construct |
+| [5. Reliability](stages/stage-5.qmd) | Reliability | Judgements recur across calls, judges or wordings | For each construct |
+| [6. Stability](stages/stage-6.qmd) | Stability | Components are versioned and triggers for re-assessment are declared | Once |
+| [Validation record](stages/record.qmd) | All three | The record is published | For each construct |
+
+::: {.callout-important title="This is a proposal, not yet a standard"}
+Version 0.1 was written by a single group. It becomes a standard only if a wider community agrees on it. [How it becomes a standard](process.qmd) describes that process.
+:::
+
+## What it covers
+
+The framework covers judges that score items directly, such as an interview excerpt, an online comment or a learner's turn. Judges that compare two outputs and choose the better one would need a separate protocol.
+
+## Where to start
+
+- **You want to validate a judge.** Go to the [blank templates](templates/blank.qmd) and use the requirements as you fill them in.
+- **You want to see one completed.** Read the worked examples on [cognitive engagement](templates/example.qmd) and [incivility in online comments](templates/example-incivility.qmd).
+- **You want a prompt to start from.** Browse the [existing evaluations](templates/evaluations.qmd) in SignalsLab.
+- **You want to understand the reasoning.** Read [the paper](paper/index.qmd).
+- **You want to shape the standard.** Go to the [open questions](open-questions.qmd).
+
+## How to read a requirement
+
+::: {.req}
+**0.0** Requirements appear in a box like this one, with a number to use in comments. [open question]{.open-tag}
+
+[A short reason follows. The tag marks a requirement that is linked to one of the [open questions](open-questions.qmd), where we most need other views.]{.why}
+:::
+
+## How to comment
+
+1. **On a sentence or a requirement.** Select the text on any page and choose *Annotate*. This uses Hypothesis, which needs a free account. Your comment is public.
+2. **On GitHub.** Choose *Report an issue* on any page and give the requirement number.
+
+Disagreement is as useful as support, especially when it comes with an example.
+
+## How to cite
+
+> Joksimovic, S., Deho, O. B., Liu, P., Zhao, L., Wang, H., & Zhang, X. (2026). *Validating LLM judges in the social sciences: A proposed standard* (Version 0.1) [Working draft]. Centre for Change and Complexity in Learning, Adelaide University. https://c3l-ai.github.io/llm-judge-standard
+
+Please cite the version number, as the requirements will change.

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the version you used."
+title: "Validating LLM Judges in the Social Sciences: A Proposed Standard"
+type: dataset
+version: "0.1"
+authors:
+  - family-names: Joksimovic
+    given-names: Srecko
+    affiliation: "Centre for Change and Complexity in Learning (C3L), Adelaide University; School of Education, Adelaide University"
+    orcid: "https://orcid.org/0000-0001-6632-3812"
+  - family-names: Deho
+    given-names: Oscar
+    affiliation: "Centre for Change and Complexity in Learning (C3L), Adelaide University; School of Education, Adelaide University"
+  - family-names: Liu
+    given-names: Paggie
+    affiliation: "Centre for Change and Complexity in Learning (C3L), Adelaide University; School of Education, Adelaide University"
+  - family-names: Zhao
+    given-names: Linxuan
+    affiliation: "Centre for Change and Complexity in Learning (C3L), Adelaide University; School of Education, Adelaide University"
+  - family-names: Wang
+    given-names: Haiyue
+    affiliation: "Centre for Change and Complexity in Learning (C3L), Adelaide University; School of Education, Adelaide University"
+  - family-names: Zhang
+    given-names: Xuwei
+    affiliation: "Centre for Change and Complexity in Learning (C3L), Adelaide University; School of Education, Adelaide University"
+license: CC-BY-4.0
+url: "https://c3l-ai.github.io/llm-judge-standard"

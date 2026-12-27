@@ -1,0 +1,11 @@
+# The paper {.unnumbered}
+
+This part holds the full text of the paper behind the framework, *Towards a Standard for Validating LLM-as-a-Judge in Education: A Framework and a System for Applying It*. It gives the reasoning for the requirements, reviews how LLM judges are validated today and applies the framework to hallucination in SignalsLab. The paper draws its evidence from education, where the framework was developed. The requirements on this site are written for the social sciences more broadly.
+
+The text follows the draft of 28 December 2026. Details still to be added appear [like this]{.todo}. The abstract and conclusion will follow. The appendix to the paper is available here as the [worked example](../templates/example.qmd).
+
+- [1 Introduction](1-introduction.qmd)
+- [2 Related Work](2-related-work.qmd)
+- [3 Validity, Reliability, Stability: A Framework for LLM Judges](3-framework.qmd)
+- [4 Applying the Framework for Validating LLM Judges](4-use-case.qmd)
+- [5 Discussion](5-discussion.qmd)

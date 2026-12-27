@@ -1,0 +1,28 @@
+# How it becomes a standard
+
+Standards for research practice usually begin as proposals, are agreed through a structured consensus process, and are revised as methods and evidence change [@moher2010guidance]. This draft is at the first step.
+
+| Step | What happens | Result |
+|:--|:----|:--|
+| 1. Open comment | Anyone can comment on this site, from [date] to [date] | A public summary of comments and how each was handled |
+| 2. Delphi study | An invited panel rates the requirements anonymously over several rounds, with feedback after each | Agreement, revision or removal of each requirement |
+| 3. Version 1.0 | The agreed requirements are published with a checklist and an explanation of each item | The first version of the standard |
+| 4. Maintenance | The standard is reviewed on a schedule and revised as the technology changes | Numbered versions |
+
+: Planned steps {#tbl-process}
+
+## How comments are used
+
+Comments are public and appear under the name of the account that posted them. We will group them by requirement, publish a summary, and use them to prepare the items for the first Delphi round. Comments inform the panel. They are not votes.
+
+TRIPOD-LLM, the reporting guideline for studies that use LLMs in medicine, takes public comments in a similar way and has an expert panel decide on revisions [@gallifant2025tripod].
+
+## The Delphi study
+
+The composition of the panel, the number of rounds and the level of agreement that counts as consensus will be published here before the first round. Many Delphi studies have claimed consensus without setting that level in advance [@diamond2014defining]. The study will be reported using the ACCORD guideline [@gattrell2024accord].
+
+We want the panel to include researchers from across the social sciences, such as education, psychology, sociology, political science and communication, along with specialists in measurement, developers of LLM judges, and the practitioners and institutions that rely on the results.
+
+## Independence
+
+The standard is independent of any platform. SignalsLab, developed at C3L, is one implementation. The requirements can be met with other tools.

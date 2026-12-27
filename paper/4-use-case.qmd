@@ -1,0 +1,57 @@
+# 4 Applying the Framework for Validating LLM Judges
+
+Applying the framework involves several steps that are laborious to carry out by hand, from fixing the protocol to compiling the validation record. SignalsLab (https://signalslab.c3l.ai), a platform for evaluating educational dialogue with LLM judges, supports much of this work. Users upload data, select or define a construct and configure the judge. SignalsLab then runs the judge under that configuration and compares its output with human labels. The prompts for its evaluations are publicly available (<https://github.com/c3l-ai/signalslab-evals-setup>). We follow one construct, hallucination, through the six stages, since unsupported claims by an AI tutor can mislead learners and even experts struggle to label such claims consistently [@qian2026towards]. Toxicity, bias and relevance went through the same process and are used here for comparison, while results are reported in Supplementary Materials (Appendix B).
+
+The hallucination data came from RAGTruth [@niu2024ragtruth], a public corpus of 17,790 LLM responses with human hallucination labels. We drew a stratified sample of 200 responses, half of which were labelled as hallucinated. The comparison constructs used three other datasets with human labels. These were online comments for toxicity (Jigsaw, n = 200), news sentences for bias (BABE, n = 99) and learner dialogue with AI for relevance (FLoRA, n = 200).
+
+## Scope declaration
+
+Hallucination, the generation of plausible but false or unsupported content, is one of the most commonly discussed problems in the use of LLMs [@huang2025survey]. In education, an AI tutor may present something it made up as fact, which can compromise the learning experience [@qian2026towards]. In research, including the social sciences, LLMs have generated references to works that do not exist [@walters2023fabrication]. Our aim was to establish the evaluation of hallucination in SignalsLab. The judge assessed single AI responses against the source text provided in the prompt, for research purposes only. The corpus contains no educational dialogue, so the results do not extend to conversations between learners and AI tutors.
+
+## Stage 1: Construct specification
+
+A construct has to be defined precisely enough for independent coders to agree on its boundary cases. We defined hallucination as presenting false or unsupported information as fact, and the judge recorded it as present or absent. Binary judgements are the default in our framework, as LLM judges agree with each other more when criteria are broken into binary questions than when they score on a Likert scale [@lee2025checkeval]. Most constructs can be judged this way, and those with several levels can be split into a series of binary checks. This follows established practice in machine learning, where problems with several classes are often solved as a set of binary ones [@allwein2000reducing], including when the classes are ordered [@frank2001simple]. [Appendix 1](../templates/example.qmd) specifies one construct of this kind, cognitive engagement, which has four ordered levels.
+
+## Stage 2: Gold standard
+
+Human labels may be collected for the evaluation or reused from an existing dataset, provided that their origin and the agreement between annotators are reported. We reused an existing dataset. In RAGTruth, two annotators labelled each response independently and agreed on 91.8% of responses, which sets the level against which the judge is assessed [@niu2024ragtruth]. Reuse has a cost. The corpus is public, so the judge may have encountered it in training, which could inflate agreement.
+
+For complex constructs, such as the cognitive engagement example in [Appendix 1](../templates/example.qmd), a suitable dataset often does not exist and the gold standard has to be established first. Trained coders apply the construct specification to the same data independently, their agreement is measured, and remaining disagreements are resolved through discussion [@garrison2006revisiting]. @kovanovic2016towards, for instance, followed this route for cognitive presence, a construct that captures phases of critical inquiry. Two coders labelled 1,747 discussion messages and agreed on 98.1% of them, and the labels were then used to develop an automated classifier. An LLM judge of a complex construct needs a reference of the same standard.
+
+## Stage 3: Measurement protocol
+
+Every choice that affects the results is fixed and dated before the judge is assessed, so that the results cannot influence those choices. The measurement protocol records what would be documented for any instrument in the social sciences, including its instructions, responses and scoring [@schmidt2020documenting]. It adds the elements specific to an LLM judge, namely the models, their settings, the replication design and the version. A validation plan then states how the judgements will be compared with the gold standard and what level of agreement is adequate. [Appendix 1](../templates/example.qmd) provides a template for both.
+
+For hallucination, the judge received the prompt, the source text and the response, and returned a single judgement of present or absent. We compared three replication designs. Consensus ran one judge, [to add: model and version]{.todo}, [to add: k]{.todo} times per response and took the majority. Panel ran [to add: m]{.todo} judges, [to add: models and versions]{.todo}, once each and took the majority. Nested Panel ran the same [to add: m]{.todo} judges [to add: k]{.todo} times each, taking the majority within each judge and then across judges. All judges ran at a temperature of [to add: value]{.todo}, and invalid output was [to add: treatment]{.todo}. The judgements were compared with the human labels for all 200 responses, with the agreement between the annotators as the reference level. [to add: State the date the protocol was fixed, and whether any of the 200 responses were used to refine the judge.]{.todo}
+
+## Stage 4: Validation
+
+The judge is compared with the gold standard, and the full table of outcomes is reported, since a single figure hides the kind of error the judge makes ([Table 1](4-use-case.qmd#table-1)). With Consensus, the judge matched the human labels on 85.5% of responses, below the 91.8% reached by the annotators. Its errors leaned in one direction, with 22 false alarms and 7 missed hallucinations. A judge used to screen responses for human review could tolerate this. One used to estimate how often a tutor hallucinates would overstate the rate.
+
+::: {#table-1}
+[**Table 1.** Agreement between the judge and human labels on hallucination (n = 200)]{.cap}
+
+| Design | Correctly flagged | False alarms | Missed | Correctly passed | Agreement, 95% CI | κ, 95% CI |
+|:----|--:|--:|--:|--:|:------|:------|
+| Consensus | 93 | 22 | 7 | 78 | 85.5% (80.5 to 90.0) | 0.71 (0.61 to 0.80) |
+| Panel | 96 | 31 | 4 | 69 | 82.5% (77.5 to 87.5) | 0.65 (0.55 to 0.75) |
+| Nested Panel | 97 | 31 | 3 | 69 | 83.0% (78.0 to 87.5) | 0.66 (0.56 to 0.75) |
+
+: {tbl-colwidths="[16,11,10,10,11,22,20]"}
+:::
+
+The other constructs show why each needs its own evidence ([Figure 2](4-use-case.qmd#figure-2)). Agreement was highest for toxicity and hallucination and much lower for relevance and bias, whichever replication design was used. The errors also differed in kind. For relevance, the judge flagged too readily, with 64 false alarms and 7 misses under Consensus. For bias, it missed 36 of 49 biased items. A single claim that the judge is validated would conceal both problems. Under the framework, relevance and bias return to Stage 1 or Stage 3 before the judge is used.
+
+::: {#figure-2}
+![](../figures/agreement.svg){width="100%" fig-alt="Dot plot of agreement between LLM judges and human labels for toxicity, hallucination, relevance and bias under three replication designs"}
+
+[**Figure 2.** Agreement between LLM judges and human labels for four constructs under three replication designs. Points show Gwet's AC1, where 1 is perfect agreement and 0 is agreement expected by chance. Lines show 95% bootstrap confidence intervals. Agreement varies far more between constructs than between designs.]{.cap}
+:::
+
+## Stage 5: Reliability
+
+Each response is judged several times, as a single judgement gives no indication of how much the result would change if the evaluation were repeated. The three designs capture different sources of that variation. Consensus shows how consistent one judge is across repeated calls, while Panel shows how far different judges agree on the same response. Nested Panel captures both, which makes it possible to tell an inconsistent judge from judges that interpret the construct differently. Repeated calls to the same judge disagreed on [to add: x]{.todo}% of items. In the first run, the three designs reached different decisions on 25 of 200 items, yet none agreed with the human labels significantly more often than another. For hallucination, the simplest design was sufficient in terms of overall agreement, as the additional judges brought cost without a measurable gain. However, the balance of errors shifted ([Table 1](4-use-case.qmd#table-1)). The designs with several judges flagged more responses as hallucinated, which caught a few more hallucinations at the cost of more false alarms. This suggests that the choice of design should depend on which error matters more for the purpose of the evaluation. The supplementary material explains how to choose a design and set the number of calls and judges.
+
+## Stage 6: Stability
+
+Every component is versioned, and a change to the model, prompt or data triggers re-assessment before the judge is used again. SignalsLab keeps a history of runs, but does not yet monitor drift or trigger re-assessment. The results reported here therefore hold only for the configuration described above.

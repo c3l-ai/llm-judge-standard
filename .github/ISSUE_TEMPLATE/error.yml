@@ -1,0 +1,11 @@
+name: Error or broken link
+description: Report a factual error, a wrong reference or a broken link
+title: "[Error] "
+labels: [error]
+body:
+  - type: textarea
+    id: where
+    attributes:
+      label: Where is it, and what should it say?
+    validations:
+      required: true

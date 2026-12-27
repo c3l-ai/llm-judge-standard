@@ -1,0 +1,27 @@
+# Stage 5: Reliability
+
+Reliability is assessed by repeating each judgement, using the replication design fixed in Stage 3.
+
+::: {#r5-1 .req}
+**5.1** Judge each item more than once.
+:::
+
+::: {#r5-2 .req}
+**5.2** Report the share of items on which repeated calls to the same judge disagree.
+:::
+
+::: {#r5-3 .req}
+**5.3** Where several judges are used, report the share of items on which they disagree.
+:::
+
+::: {#r5-4 .req}
+**5.4** Where the settings make repeated calls almost identical, repeat the judgement with equivalent wordings of the prompt. [open question]{.open-tag}
+
+[At a temperature of zero, repeated calls largely agree by design. Varying the wording tests whether the judgement depends on the construct or on the phrasing.]{.why}
+:::
+
+## Check
+
+Judgements recur across calls, judges or wordings to the level stated in the validation plan. [open question]{.open-tag}
+
+If they do not, the source of the disagreement shows where to return. Disagreement within one judge points to the prompt. Disagreement between judges points to the construct specification, or to items that sit on a boundary.

@@ -1,0 +1,31 @@
+# Stage 2: Gold standard
+
+The gold standard is the set of human labels against which the judge is compared. Labels may be collected for the evaluation or reused from an existing dataset.
+
+For complex constructs, a suitable dataset often does not exist and has to be created. @kovanovic2016towards offer an example for cognitive presence, where two coders labelled 1,747 discussion messages and agreed on 98.1% of them.
+
+::: {#r2-1 .req}
+**2.1** Report the origin of the labels, the number of items and the balance between labels.
+:::
+
+::: {#r2-2 .req}
+**2.2** Use at least two annotators who label the same items independently, and report their agreement before disagreements are resolved. [open question]{.open-tag}
+
+[A single annotator leaves the level of human agreement unknown, so there is no way of knowing how much agreement a judge could be expected to reach. Remaining disagreements can be resolved through discussion [@garrison2006revisiting].]{.why}
+:::
+
+::: {#r2-3 .req}
+**2.3** Set aside a held-out portion, and state how the data were split.
+
+[The judge should not be assessed on the items used to refine it. Where one person contributes several items, split by person so that nobody appears in both parts.]{.why}
+:::
+
+::: {#r2-4 .req}
+**2.4** Where the dataset is public, state that the judge may have encountered it in training.
+
+[Prior exposure could inflate agreement.]{.why}
+:::
+
+## Check
+
+Agreement between annotators is reported, and the held-out items have not been used to develop the judge.

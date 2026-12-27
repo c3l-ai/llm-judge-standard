@@ -1,0 +1,59 @@
+# Worked example: cognitive engagement
+
+This example specifies cognitive engagement, using an adapted ICAP scheme [@chi2014icap]. It draws on a study of how postgraduate data science students engaged with a chatbot across four graded quizzes. The student turns quoted and the settings in the protocol and plan are illustrative.
+
+## Scope declaration
+
+| Element | Declaration |
+|:--|:-----|
+| Data | Student turns in quiz conversations with a chatbot |
+| Construct | Cognitive engagement |
+| Purpose | Research. The codes do not affect students' grades. |
+| Out of scope | The chatbot's own turns, and the correctness of an answer. No claim is made about how much students learned. |
+| Type of judgement | Direct scoring. The judge answers three yes/no questions about each turn, which together give one code. |
+
+## Construct specification
+
+| Element | Specification |
+|:--|:-----|
+| Definition | The depth of thinking that a student's turn makes visible |
+| Source | Adapted from ICAP [@chi2014icap] for dialogue between students and AI |
+| Context | The judge reads the entire conversation before the turn |
+| Scale | Four ordered levels, with one code per turn based on its most salient feature |
+| Level 1. No or minimal | Acknowledges or accepts, adding nothing about the content |
+| Level 2. Basic active | Selects, repeats or restates content already in the conversation |
+| Level 3. Reflective or constructive | Adds something new, such as an explanation, an example or an inference |
+| Level 4. Interactive | Adds something new that also builds on, questions or challenges the chatbot's previous turn |
+| Not evidence | Length, fluency, politeness, technical vocabulary or a correct answer |
+| Boundary case 1 | "So overfitting is when the model learns the noise in the training data", straight after the chatbot said the same. This is basic active, since it restates the explanation. |
+| Boundary case 2 | "So it's like memorising past exam papers?" This is reflective or constructive, since the student supplies the analogy, even though the turn is short. |
+| Prompt | [Link to the exact version used] |
+
+## Measurement protocol
+
+| Element | Protocol |
+|:--|:-----|
+| Instructions | The prompt, followed by the conversation and the turn to be judged |
+| Responses | Three yes/no questions about the turn's most salient feature. Is it at least basic active? Is it at least reflective or constructive? Is it interactive? |
+| Scoring | For each question, the majority within each judge and then across judges. The code is the highest level answered yes, or Level 1 if every answer is no. |
+| Missing or invalid responses | Missing or contradictory answers are repeated once, then sent to a human coder and reported |
+| Judges | Three models from different providers, with exact versions and dates of use |
+| Settings | Temperature and other sampling settings for each model, kept the same throughout |
+| Replication | Nested Panel, with five calls to each of the three judges |
+| Version | Version number and the date the protocol was fixed |
+
+The first four elements are adapted from @schmidt2020documenting. The remaining elements were added for LLM judges.
+
+## Validation plan
+
+| Element | Plan |
+|:--|:-----|
+| Development | How the prompt was written and revised, on which turns, and what changed between versions |
+| Gold standard | [n] turns coded by two trained coders after four calibration rounds, with agreement of [value] before disagreements were resolved |
+| Data split | One third of the turns for development, used to refine the prompt, and two thirds held out for assessment. The split is made by student, so no student appears in both. |
+| Validity | Gwet's AC1 for each question and weighted κ for the four levels, with 95% bootstrap confidence intervals and the full table of outcomes |
+| Reliability | Share of turns on which repeated calls to one judge disagree, and on which the three judges disagree |
+| Adequacy | Agreement with the human codes is no lower than agreement between the two coders |
+| Error to minimise | Coding a turn at a higher level than the human coders did, as this would overstate students' engagement. Errors in each direction are reported separately. |
+
+Development, validity and reliability are adapted from @schmidt2020documenting. The comparison of the judge with human coders draws on @calderon2025alternative.

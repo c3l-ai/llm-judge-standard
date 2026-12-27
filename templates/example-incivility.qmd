@@ -1,0 +1,66 @@
+# Worked example: incivility in online comments
+
+This example specifies incivility in public comments on political news, a construct studied across communication, political science and sociology. It uses the scheme that @coe2014online developed for newspaper websites. The comments quoted and the settings in the protocol and plan are illustrative, and no judge has been assessed.
+
+It differs from the [cognitive engagement example](example.qmd) in two ways. The construct has several forms that can occur together, where cognitive engagement has ordered levels. The results also need to be reported for groups of people, since annotators and models can both mistake a dialect for offence.
+
+## Scope declaration
+
+| Element | Declaration |
+|:--|:-----|
+| Data | Public comments on political articles from a news website |
+| Construct | Incivility |
+| Purpose | Research on how incivility varies between topics. No comment is moderated or removed as a result. |
+| Out of scope | Whether a comment is accurate, and whether its author meant to offend. No claim is made about hate speech or misinformation. |
+| Type of judgement | Direct scoring. The judge answers five yes/no questions about each comment. |
+
+## Construct specification
+
+| Element | Specification |
+|:--|:-----|
+| Definition | Features of a comment that convey needless disrespect towards the discussion, the people in it or its topic |
+| Source | @coe2014online |
+| Context | The judge reads the headline and the comment being replied to, if any, before the comment |
+| Scale | Present or absent for each of five forms. A comment is uncivil if at least one form is present. |
+| Form 1. Name-calling | Disparages a person or a group |
+| Form 2. Aspersion | Disparages an idea, a plan, a policy or a behaviour |
+| Form 3. Accusation of lying | States or implies that an idea, a plan or a policy is dishonest |
+| Form 4. Vulgarity | Uses profanity or language that would be out of place in a professional setting |
+| Form 5. Pejorative for speech | Disparages the way someone communicates |
+| Not evidence | Disagreement, criticism that gives reasons, negative emotion, or spelling and grammar that reflect a dialect |
+| Boundary case 1 | "This policy will fail, and the minister was warned." No form is present, since the criticism is strong but not disparaging. |
+| Boundary case 2 | "The costings are a con." Accusation of lying is present, since the comment implies that the plan is dishonest without calling anyone a liar. |
+| Boundary case 3 | "He called the rest of us idiots, and that is the problem." No form is present, since the author reports an insult and does not make one. |
+| Prompt | [Link to the exact version used] |
+
+## Measurement protocol
+
+| Element | Protocol |
+|:--|:-----|
+| Instructions | The prompt, followed by the headline, the comment being replied to and the comment to be judged |
+| Responses | Five yes/no questions, one for each form |
+| Scoring | For each question, the majority within each judge and then across judges. A comment is uncivil if any answer is yes. |
+| Missing or invalid responses | Missing answers are repeated once, then sent to a human coder. Refusals to process offensive content are counted and reported. |
+| Judges | Three models from different providers, with exact versions and dates of use |
+| Settings | Temperature and other sampling settings for each model, kept the same throughout |
+| Replication | Nested Panel, with five calls to each of the three judges |
+| Version | Version number and the date the protocol was fixed |
+
+The first four elements are adapted from @schmidt2020documenting. The remaining elements were added for LLM judges.
+
+## Validation plan
+
+| Element | Plan |
+|:--|:-----|
+| Development | How the prompt was written and revised, on which comments, and what changed between versions |
+| Gold standard | [n] comments coded by two trained coders, with agreement reported for each form before disagreements were resolved |
+| Data split | One third of the comments for development, used to refine the prompt, and two thirds held out for assessment. The split is made by author, so no author appears in both. |
+| Validity | Gwet's AC1 for each form and for incivility overall, with 95% bootstrap confidence intervals, the full table of outcomes and the share of comments in which each form occurs |
+| Reliability | Share of comments on which repeated calls to one judge disagree, and on which the three judges disagree |
+| Adequacy | For each form, agreement with the human codes is no lower than agreement between the two coders |
+| Results by group | False alarms reported separately for comments written in different dialects or varieties of English |
+| Error to minimise | Flagging criticism that is strong but civil, as this would make debate look more hostile than it is. Errors in each direction are reported separately. |
+
+Agreement is set for each form because human coders find some forms harder than others. In the original study, Krippendorff's α ranged from .61 for aspersion to .91 for vulgarity [@coe2014online]. A single level for incivility overall would hide that difference.
+
+Results are reported by group because labels of offensive language can carry bias. Models trained on widely used datasets were up to twice as likely to label tweets in African American English as offensive [@sap2019risk].
