@@ -16,7 +16,7 @@ It opens with a scope declaration, moves through six stages and closes with a va
 
 | Step | Serves | Check that must pass | Completed |
 |:--|:--|:----|:--|
-| [Scope declaration](https://c3l-ai.github.io/llm-judge-standard/stages/scope.html) | All three | A reader can tell what falls inside and outside the evaluation | Once |
+| [Scope declaration](https://c3l-ai.github.io/llm-judge-standard/stages/scope.html) | All three | None | Once |
 | [1. Construct specification](https://c3l-ai.github.io/llm-judge-standard/stages/stage-1.html) | Validity | Independent coders agree on the boundary cases | For each construct |
 | [2. Gold standard](https://c3l-ai.github.io/llm-judge-standard/stages/stage-2.html) | Validity | Human agreement is reported and held-out items are set aside | For each construct |
 | [3. Measurement protocol](https://c3l-ai.github.io/llm-judge-standard/stages/stage-3.html) | All three | The protocol and validation plan are fixed and dated | Once |

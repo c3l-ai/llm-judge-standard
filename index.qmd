@@ -8,7 +8,7 @@ It opens with a scope declaration, moves through six stages and closes with a va
 
 | Step | Serves | Check that must pass | Completed |
 |:--|:--|:----|:--|
-| [Scope declaration](stages/scope.qmd) | All three | A reader can tell what falls inside and outside the evaluation | Once |
+| [Scope declaration](stages/scope.qmd) | All three | None | Once |
 | [1. Construct specification](stages/stage-1.qmd) | Validity | Independent coders agree on the boundary cases | For each construct |
 | [2. Gold standard](stages/stage-2.qmd) | Validity | Human agreement is reported and held-out items are set aside | For each construct |
 | [3. Measurement protocol](stages/stage-3.qmd) | All three | The protocol and validation plan are fixed and dated | Once |

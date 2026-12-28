@@ -26,6 +26,8 @@ The protocol builds on the guideline by @schmidt2020documenting for documenting 
 
 ::: {#r3-5 .req}
 **3.5** The protocol and the plan should be fixed and dated before the judge is run on the held-out items.
+
+[This follows the logic of preregistration, which separates what was planned from what was decided after seeing the results [@nosek2018preregistration]. The scope declaration, construct specification, protocol and plan can be registered together in a public registry, such as the Open Science Framework.]{.why}
 :::
 
 ## Check

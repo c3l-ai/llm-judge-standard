@@ -31,7 +31,3 @@ The scope declaration sets the boundaries of the evaluation before any construct
 
 [The current draft covers direct scoring of single items.]{.why}
 :::
-
-## Check
-
-A reader who was not involved can tell from the declaration whether a new dataset or use falls inside the evaluation.
