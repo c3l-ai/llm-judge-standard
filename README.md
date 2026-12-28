@@ -51,6 +51,26 @@ The prompts for existing SignalsLab evaluations are in [c3l-ai/signalslab-evals-
 
 Install [Quarto](https://quarto.org/docs/get-started/), then run `quarto preview`. A push to `main` renders and publishes the site through GitHub Actions.
 
-## Licence and citation
+## How to cite
 
-[CC BY 4.0](LICENSE). Citation details are in [CITATION.cff](CITATION.cff). Please cite the version number.
+> Joksimovic, S., Deho, O. B., Liu, P., Zhao, L., Wang, H., & Zhang, X. (2026). *Validating LLM judges in the social sciences: A proposed standard* (Version 0.1) [Working draft]. Centre for Change and Complexity in Learning, Adelaide University. https://c3l-ai.github.io/llm-judge-standard
+
+```bibtex
+@techreport{joksimovic2026validating,
+  title       = {Validating {LLM} Judges in the Social Sciences: A Proposed Standard},
+  author      = {Joksimovic, Srecko and Deho, Oscar B. and Liu, Paggie and Zhao, Linxuan and Wang, Haiyue and Zhang, Xuwei},
+  year        = {2026},
+  institution = {Centre for Change and Complexity in Learning, Adelaide University},
+  type        = {Working draft},
+  number      = {Version 0.1},
+  url         = {https://c3l-ai.github.io/llm-judge-standard}
+}
+```
+
+Other formats: [BibTeX](cite/validating-llm-judges.bib), [RIS](cite/validating-llm-judges.ris), [EndNote](cite/validating-llm-judges.enw), [CSL JSON](cite/validating-llm-judges.json). Please cite the version number, as the requirements will change.
+
+When the version changes, update the files in `cite/`, `CITATION.cff`, this section and the APA entry in `index.qmd`.
+
+## Licence
+
+[CC BY 4.0](LICENSE)

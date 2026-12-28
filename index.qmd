@@ -50,6 +50,28 @@ Disagreement is as useful as support, especially when it comes with an example.
 
 ## How to cite
 
+::: {.panel-tabset}
+
+## APA
+
 > Joksimovic, S., Deho, O. B., Liu, P., Zhao, L., Wang, H., & Zhang, X. (2026). *Validating LLM judges in the social sciences: A proposed standard* (Version 0.1) [Working draft]. Centre for Change and Complexity in Learning, Adelaide University. https://c3l-ai.github.io/llm-judge-standard
 
-Please cite the version number, as the requirements will change.
+## BibTeX
+
+```bibtex
+{{< include cite/validating-llm-judges.bib >}}
+```
+
+## RIS
+
+```text
+{{< include cite/validating-llm-judges.ris >}}
+```
+
+:::
+
+**Download the citation**
+
+[BibTeX](cite/validating-llm-judges.bib){.btn .btn-outline-primary .btn-sm download="validating-llm-judges.bib"} [RIS](cite/validating-llm-judges.ris){.btn .btn-outline-primary .btn-sm download="validating-llm-judges.ris"} [EndNote](cite/validating-llm-judges.enw){.btn .btn-outline-primary .btn-sm download="validating-llm-judges.enw"} [CSL JSON](cite/validating-llm-judges.json){.btn .btn-outline-primary .btn-sm download="validating-llm-judges.json"}
+
+RIS files open in Zotero, Mendeley and EndNote. Please cite the version number, as the requirements will change. To refer to a single requirement, add its number, for example (Joksimovic et al., 2026, requirement 2.3).

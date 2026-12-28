@@ -1,0 +1,20 @@
+[
+  {
+    "id": "joksimovic2026validating",
+    "type": "report",
+    "title": "Validating LLM Judges in the Social Sciences: A Proposed Standard",
+    "author": [
+      {"family": "Joksimovic", "given": "Srecko"},
+      {"family": "Deho", "given": "Oscar B."},
+      {"family": "Liu", "given": "Paggie"},
+      {"family": "Zhao", "given": "Linxuan"},
+      {"family": "Wang", "given": "Haiyue"},
+      {"family": "Zhang", "given": "Xuwei"}
+    ],
+    "issued": {"date-parts": [[2026]]},
+    "publisher": "Centre for Change and Complexity in Learning, Adelaide University",
+    "genre": "Working draft",
+    "number": "Version 0.1",
+    "URL": "https://c3l-ai.github.io/llm-judge-standard"
+  }
+]

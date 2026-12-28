@@ -9,7 +9,7 @@ authors:
     affiliation: "Centre for Change and Complexity in Learning (C3L), Adelaide University; School of Education, Adelaide University"
     orcid: "https://orcid.org/0000-0001-6632-3812"
   - family-names: Deho
-    given-names: Oscar
+    given-names: Oscar B.
     affiliation: "Centre for Change and Complexity in Learning (C3L), Adelaide University; School of Education, Adelaide University"
   - family-names: Liu
     given-names: Paggie
@@ -25,3 +25,24 @@ authors:
     affiliation: "Centre for Change and Complexity in Learning (C3L), Adelaide University; School of Education, Adelaide University"
 license: CC-BY-4.0
 url: "https://c3l-ai.github.io/llm-judge-standard"
+preferred-citation:
+  type: report
+  title: "Validating LLM Judges in the Social Sciences: A Proposed Standard"
+  authors:
+    - family-names: Joksimovic
+      given-names: Srecko
+    - family-names: Deho
+      given-names: Oscar B.
+    - family-names: Liu
+      given-names: Paggie
+    - family-names: Zhao
+      given-names: Linxuan
+    - family-names: Wang
+      given-names: Haiyue
+    - family-names: Zhang
+      given-names: Xuwei
+  year: 2026
+  version: "0.1"
+  institution:
+    name: "Centre for Change and Complexity in Learning, Adelaide University"
+  url: "https://c3l-ai.github.io/llm-judge-standard"
