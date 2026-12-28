@@ -1,80 +1,88 @@
 # Blank templates
 
-Copy these tables into your own document. The numbers refer to the requirements. The scope, specification, protocol and plan are completed before the judge is assessed.
+Copy these tables into your own document and replace the placeholders. The numbers refer to the requirements. The scope, specification, protocol and plan are completed before the judge is assessed.
+
+[Text in this font is a placeholder.]{.ph} It shows the kind of entry expected, using one example throughout, a judge that codes trust in government in open-ended survey answers. Square brackets mark details that only you can supply. The example is illustrative, and no such study was carried out.
 
 ## Scope declaration
 
+One table is completed for the evaluation.
+
 | Requirement | Element | Declaration |
 |:-|:--|:-----|
-| S.1 | Data | |
-| S.2 | Constructs | |
-| S.3 | Purpose | |
-| S.4 | Out of scope | |
-| S.5 | Type of judgement | |
+| S.1 | Data | [Answers to one open-ended question in a national survey, collected in \[month and year\]]{.ph} |
+| S.2 | Constructs | [Trust in government]{.ph} |
+| S.3 | Purpose | [Research on how trust varies between regions. The results do not affect the people who answered.]{.ph} |
+| S.4 | Out of scope | [Trust in individual politicians, and whether an answer is factually accurate]{.ph} |
+| S.5 | Type of judgement | [Direct scoring. The judge answers one yes/no question about each answer.]{.ph} |
 
-: {tbl-colwidths="[16,36,48]"}
+: {tbl-colwidths="[16,30,54]"}
 
 ## Construct specification
 
-Complete one for each construct.
+One table is completed for each construct.
 
 | Requirement | Element | Specification |
 |:-|:--|:-----|
-| 1.1 | Definition | |
-| 1.1 | Source | |
-| 1.2 | Context | |
-| 1.3 | Scale and levels | |
-| 1.4 | Not evidence | |
-| 1.4 | Boundary cases | |
-| 1.5 | Prompt | |
+| 1.1 | Definition | [The answer expresses confidence that the government acts in the public interest]{.ph} |
+| 1.1 | Source | [\[Full reference for the definition, such as an established scale or coding scheme\]]{.ph} |
+| 1.2 | Context | [The survey question, followed by the full answer]{.ph} |
+| 1.3 | Scale and levels | [Binary. Present or absent.]{.ph} |
+| 1.4 | Not evidence | [Support for a party or a policy, or satisfaction with a single service]{.ph} |
+| 1.4 | Boundary cases | ["They mean well but never deliver." Absent, since good intentions are acknowledged but confidence is not expressed. \[Add two or three more, each with the reasoning\]]{.ph} |
+| 1.5 | Prompt | [\[Link to the exact version used\]]{.ph} |
 
-: {tbl-colwidths="[16,36,48]"}
+: {tbl-colwidths="[16,30,54]"}
 
 ## Measurement protocol
 
+One table is completed for the evaluation.
+
 | Requirement | Element | Protocol |
 |:-|:--|:-----|
-| 3.1 | Instructions | |
-| 3.1 | Responses | |
-| 3.1 | Scoring | |
-| 3.1 | Missing or invalid responses | |
-| 3.2 | Judges, versions and dates of use | |
-| 3.2 | Settings | |
-| 3.3 | Replication | |
-| 3.5 | Version and date fixed | |
+| 3.1 | Instructions | [The prompt, followed by the survey question and the answer to be judged]{.ph} |
+| 3.1 | Responses | [Yes or no, with a reason of one sentence]{.ph} |
+| 3.1 | Scoring | [The majority within each judge and then across judges]{.ph} |
+| 3.1 | Missing or invalid responses | [Repeated once, then sent to a human coder and reported]{.ph} |
+| 3.2 | Judges, versions and dates of use | [\[Provider, model and exact version\], used from \[date\] to \[date\]. \[Repeat for each judge\]]{.ph} |
+| 3.2 | Settings | [Temperature \[value\], \[any other sampling settings\], the same for every call]{.ph} |
+| 3.3 | Replication | [Nested Panel, with \[k\] calls to each of \[m\] judges]{.ph} |
+| 3.5 | Version and date fixed | [Version \[number\], fixed on \[date\], before any run on the held-out items]{.ph} |
 
-: {tbl-colwidths="[16,36,48]"}
+: {tbl-colwidths="[16,30,54]"}
 
 ## Validation plan
 
+One table is completed for each construct, before the judge is run on the held-out items.
+
 | Requirement | Element | Plan |
 |:-|:--|:-----|
-| 2.1 | Gold standard | |
-| 2.2 | Annotators and their agreement | |
-| 2.3 | Data split | |
-| 2.3 | Development of the prompt | |
-| 3.4 | Validity statistics | |
-| 3.4 | Reliability statistics | |
-| 3.4 | Adequate agreement | |
-| 3.4 | Error to minimise | |
+| 2.1, 2.4 | Gold standard | [\[n\] answers coded for this study, \[x\]% labelled present. The data are not public, so the judge is unlikely to have seen them in training.]{.ph} |
+| 2.2 | Annotators and their agreement | [Two trained coders working independently, with agreement of \[statistic and value\] before disagreements were resolved]{.ph} |
+| 2.3 | Data split | [One third for development and two thirds held out, split by person]{.ph} |
+| 2.3 | Development of the prompt | [\[How the prompt was written and revised, on which items, and what changed between versions\]]{.ph} |
+| 3.4 | Validity statistics | [Gwet's AC1 and Cohen's κ with 95% confidence intervals, and the full table of outcomes]{.ph} |
+| 3.4 | Reliability statistics | [Share of answers on which repeated calls to one judge disagree, and on which the judges disagree. Up to \[x\]% is acceptable.]{.ph} |
+| 3.4 | Adequate agreement | [No lower than agreement between the two coders]{.ph} |
+| 3.4 | Error to minimise | [Reading trust into neutral answers, as this would overstate trust in government]{.ph} |
 
-: {tbl-colwidths="[16,36,48]"}
+: {tbl-colwidths="[16,30,54]"}
 
 ## Validation record
 
-Complete after the assessment, and attach the four tables above.
+One table is completed for each construct after the assessment, with the four tables above attached.
 
 | Requirement | Element | Result |
 |:-|:--|:-----|
-| 4.2 | Table of outcomes | |
-| 4.3 | Agreement with human labels, with confidence intervals | |
-| 4.3 | Agreement between annotators | |
-| 4.5 | Results by group | |
-| 5.2 | Disagreement within a judge | |
-| 5.3 | Disagreement between judges | |
-| 6.1 | Versions of all components | |
-| 6.2 | Triggers for re-assessment | |
-| V.3 | Checks not passed, and action taken | |
-| V.4 | Where the record is published | |
+| 4.2 | Table of outcomes | [Correctly present \[n\], false alarms \[n\], missed \[n\], correctly absent \[n\]]{.ph} |
+| 4.3, 4.4 | Agreement with human labels, with confidence intervals | [AC1 \[value\] (95% CI \[lower\] to \[upper\]) and κ \[value\] (95% CI \[lower\] to \[upper\])]{.ph} |
+| 4.3 | Agreement between annotators | [AC1 \[value\] and κ \[value\]]{.ph} |
+| 4.5 | Results by group | [For each region, AC1 \[value\], false alarms \[n\] and missed \[n\]]{.ph} |
+| 5.2 | Disagreement within a judge | [\[x\]% of answers for \[judge 1\], \[x\]% for \[judge 2\]]{.ph} |
+| 5.3 | Disagreement between judges | [\[x\]% of answers]{.ph} |
+| 6.1 | Versions of all components | [Model \[version\], prompt \[version\], settings \[version\], gold standard \[version\]]{.ph} |
+| 6.2, 6.4 | Triggers for re-assessment | [A change to the model, the prompt or the survey question. A fixed set of \[n\] answers is scored again every \[period\].]{.ph} |
+| V.3 | Checks not passed, and action taken | [Stage 4 was not passed at the first attempt. The boundary cases were revised and the judge was assessed again on new held-out answers. \[Or: every check was passed\]]{.ph} |
+| V.4 | Where the record is published | [\[Link or DOI\]]{.ph} |
 
-: {tbl-colwidths="[16,36,48]"}
+: {tbl-colwidths="[16,30,54]"}

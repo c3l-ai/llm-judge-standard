@@ -27,7 +27,7 @@ This example specifies cognitive engagement, using an adapted ICAP scheme [@chi2
 | Not evidence | Length, fluency, politeness, technical vocabulary or a correct answer |
 | Boundary case 1 | "So overfitting is when the model learns the noise in the training data", straight after the chatbot said the same. This is basic active, since it restates the explanation. |
 | Boundary case 2 | "So it's like memorising past exam papers?" This is reflective or constructive, since the student supplies the analogy, even though the turn is short. |
-| Prompt | [Link to the exact version used] |
+| Prompt | [\[Link to the exact version used\]]{.ph} |
 
 ## Measurement protocol
 
@@ -49,7 +49,7 @@ The first four elements are adapted from @schmidt2020documenting. The remaining 
 | Element | Plan |
 |:--|:-----|
 | Development | How the prompt was written and revised, on which turns, and what changed between versions |
-| Gold standard | [n] turns coded by two trained coders after four calibration rounds, with agreement of [value] before disagreements were resolved |
+| Gold standard | [\[n\]]{.ph} turns coded by two trained coders after four calibration rounds, with agreement of [\[value\]]{.ph} before disagreements were resolved |
 | Data split | One third of the turns for development, used to refine the prompt, and two thirds held out for assessment. The split is made by student, so no student appears in both. |
 | Validity | Gwet's AC1 for each question and weighted κ for the four levels, with 95% bootstrap confidence intervals and the full table of outcomes |
 | Reliability | Share of turns on which repeated calls to one judge disagree, and on which the three judges disagree |

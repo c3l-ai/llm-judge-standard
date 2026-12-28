@@ -3,19 +3,19 @@
 Results hold for the configuration that was tested. This stage keeps the judge in use the same as the judge that was validated.
 
 ::: {#r6-1 .req}
-**6.1** Give a version to every component, namely the model, the prompt, the settings and the gold standard.
+**6.1** Every component should be versioned, namely the model, the prompt, the settings and the gold standard.
 :::
 
 ::: {#r6-2 .req}
-**6.2** Declare in advance what triggers re-assessment. At a minimum, this includes a change to the model, the prompt or the kind of data being judged. [open question]{.open-tag}
+**6.2** The changes that trigger re-assessment should be declared in advance. At a minimum, these should include a change to the model, the prompt or the kind of data being judged. [open question]{.open-tag}
 :::
 
 ::: {#r6-3 .req}
-**6.3** Repeat the assessment before a changed judge is used again.
+**6.3** A judge that has changed should be assessed again before further use.
 :::
 
 ::: {#r6-4 .req}
-**6.4** Where a provider can update the model without notice, score a fixed set of gold-standard items again on a schedule. [open question]{.open-tag}
+**6.4** Where a provider can update the model without notice, a fixed set of gold-standard items should be scored again on a schedule. [open question]{.open-tag}
 
 [The accuracy of GPT-4 on one task fell from 84% to 51% between two versions released three months apart [@chen2023chatgpt].]{.why}
 :::

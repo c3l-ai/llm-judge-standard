@@ -3,27 +3,27 @@
 A construct has to be defined precisely enough for independent coders to agree on its boundary cases. This benefits both the judge and the coders. Adding inclusion and exclusion criteria to the prompt raised GPT-4o's agreement with humans on student reflection from κ = 0.34 to 0.78 [@wei2026scaffolding].
 
 ::: {#r1-1 .req}
-**1.1** Define the construct and cite the source of the definition.
+**1.1** The construct should be defined, and the source of the definition should be cited.
 :::
 
 ::: {#r1-2 .req}
-**1.2** State the context the judge reads with each item.
+**1.2** The context provided to the judge with each item should be described.
 
 [A judge that reads only the current turn measures something different from one that reads the whole conversation.]{.why}
 :::
 
 ::: {#r1-3 .req}
-**1.3** State the scale. Use binary judgements by default, and split a construct with several levels into a series of yes/no questions. [open question]{.open-tag}
+**1.3** The scale should be specified. Judgements should be binary by default, and a construct with several levels should be divided into a series of yes/no questions. [open question]{.open-tag}
 
 [LLM judges agree with each other more when criteria are broken into binary questions than when they score on a Likert scale [@lee2025checkeval]. Splitting follows established practice in machine learning [@allwein2000reducing], including for ordered classes [@frank2001simple].]{.why}
 :::
 
 ::: {#r1-4 .req}
-**1.4** State what does not count as evidence, and give boundary cases with the reasoning for each.
+**1.4** Features that do not count as evidence of the construct should be listed, and boundary cases should be given with the reasoning for each.
 :::
 
 ::: {#r1-5 .req}
-**1.5** Publish the exact prompt.
+**1.5** The exact prompt should be published.
 
 [The wording of the prompt shapes what is measured.]{.why}
 :::

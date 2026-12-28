@@ -3,21 +3,21 @@
 The validation record collects the evidence for one construct in one place. It allows a reader to judge how far the results can be trusted, and to compare one evaluation with another.
 
 ::: {#v-1 .req}
-**V.1** Complete one record for each construct.
+**V.1** A separate record should be completed for each construct.
 :::
 
 ::: {#v-2 .req}
-**V.2** Include the scope, the construct specification, the measurement protocol, the validation plan and the results of Stages 4 to 6.
+**V.2** The record should include the scope, the construct specification, the measurement protocol, the validation plan and the results of Stages 4 to 6.
 :::
 
 ::: {#v-3 .req}
-**V.3** Report every check that was not passed, and what was done about it.
+**V.3** Every check that was not passed should be reported, together with the action taken.
 
 [Readers need to know where a judge fell short, whatever its purpose.]{.why}
 :::
 
 ::: {#v-4 .req}
-**V.4** Publish the record. Claim that a judge has been validated only where its record is public.
+**V.4** The record should be published. A judge should be described as validated only where its record is public.
 :::
 
 A blank record is included with the [templates](../templates/blank.qmd).

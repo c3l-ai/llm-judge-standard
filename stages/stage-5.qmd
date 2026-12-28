@@ -3,19 +3,19 @@
 Reliability is assessed by repeating each judgement, using the replication design fixed in Stage 3.
 
 ::: {#r5-1 .req}
-**5.1** Judge each item more than once.
+**5.1** Each item should be judged more than once.
 :::
 
 ::: {#r5-2 .req}
-**5.2** Report the share of items on which repeated calls to the same judge disagree.
+**5.2** The share of items on which repeated calls to the same judge disagree should be reported.
 :::
 
 ::: {#r5-3 .req}
-**5.3** Where several judges are used, report the share of items on which they disagree.
+**5.3** Where several judges are used, the share of items on which they disagree should be reported.
 :::
 
 ::: {#r5-4 .req}
-**5.4** Where the settings make repeated calls almost identical, repeat the judgement with equivalent wordings of the prompt. [open question]{.open-tag}
+**5.4** Where the settings make repeated calls almost identical, the judgement should be repeated with equivalent wordings of the prompt. [open question]{.open-tag}
 
 [At a temperature of zero, repeated calls largely agree by design. Varying the wording tests whether the judgement depends on the construct or on the phrasing.]{.why}
 :::

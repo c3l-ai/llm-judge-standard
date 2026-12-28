@@ -3,27 +3,27 @@
 The judge is compared with the gold standard on the held-out items.
 
 ::: {#r4-1 .req}
-**4.1** Assess the judge on the held-out items only.
+**4.1** The judge should be assessed only on the held-out items.
 :::
 
 ::: {#r4-2 .req}
-**4.2** Report the full table of outcomes.
+**4.2** The full table of outcomes should be reported.
 
 [A single figure hides the kind of error the judge makes. A judge with many false alarms may suit screening for human review and be unsuitable for estimating how often something occurs.]{.why}
 :::
 
 ::: {#r4-3 .req}
-**4.3** Report agreement with confidence intervals, next to the agreement between annotators.
+**4.3** Agreement with the human labels should be reported with confidence intervals, alongside the agreement between annotators.
 :::
 
 ::: {#r4-4 .req}
-**4.4** Report more than one agreement statistic when one label is rare.
+**4.4** Where one label is rare, more than one agreement statistic should be reported.
 
 [Statistics that correct for chance can diverge sharply when most items share the same label.]{.why}
 :::
 
 ::: {#r4-5 .req}
-**4.5** Report results separately for each construct, and for groups of people where the scope includes them. [open question]{.open-tag}
+**4.5** Results should be reported separately for each construct, and for groups of people where the scope includes them. [open question]{.open-tag}
 
 [Agreement on one construct, or for one group, says little about another.]{.why}
 :::

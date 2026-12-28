@@ -31,7 +31,7 @@ It differs from the [cognitive engagement example](example.qmd) in two ways. The
 | Boundary case 1 | "This policy will fail, and the minister was warned." No form is present, since the criticism is strong but not disparaging. |
 | Boundary case 2 | "The costings are a con." Accusation of lying is present, since the comment implies that the plan is dishonest without calling anyone a liar. |
 | Boundary case 3 | "He called the rest of us idiots, and that is the problem." No form is present, since the author reports an insult and does not make one. |
-| Prompt | [Link to the exact version used] |
+| Prompt | [\[Link to the exact version used\]]{.ph} |
 
 ## Measurement protocol
 
@@ -53,7 +53,7 @@ The first four elements are adapted from @schmidt2020documenting. The remaining 
 | Element | Plan |
 |:--|:-----|
 | Development | How the prompt was written and revised, on which comments, and what changed between versions |
-| Gold standard | [n] comments coded by two trained coders, with agreement reported for each form before disagreements were resolved |
+| Gold standard | [\[n\]]{.ph} comments coded by two trained coders, with agreement reported for each form before disagreements were resolved |
 | Data split | One third of the comments for development, used to refine the prompt, and two thirds held out for assessment. The split is made by author, so no author appears in both. |
 | Validity | Gwet's AC1 for each form and for incivility overall, with 95% bootstrap confidence intervals, the full table of outcomes and the share of comments in which each form occurs |
 | Reliability | Share of comments on which repeated calls to one judge disagree, and on which the three judges disagree |

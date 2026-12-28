@@ -5,23 +5,23 @@ The gold standard is the set of human labels against which the judge is compared
 For complex constructs, a suitable dataset often does not exist and has to be created. @kovanovic2016towards offer an example for cognitive presence, where two coders labelled 1,747 discussion messages and agreed on 98.1% of them.
 
 ::: {#r2-1 .req}
-**2.1** Report the origin of the labels, the number of items and the balance between labels.
+**2.1** The origin of the labels, the number of items and the balance between labels should be reported.
 :::
 
 ::: {#r2-2 .req}
-**2.2** Use at least two annotators who label the same items independently, and report their agreement before disagreements are resolved. [open question]{.open-tag}
+**2.2** Items should be labelled independently by at least two annotators, and the agreement between them should be reported as it stood before disagreements were resolved. [open question]{.open-tag}
 
 [A single annotator leaves the level of human agreement unknown, so there is no way of knowing how much agreement a judge could be expected to reach. Remaining disagreements can be resolved through discussion [@garrison2006revisiting].]{.why}
 :::
 
 ::: {#r2-3 .req}
-**2.3** Set aside a held-out portion, and state how the data were split.
+**2.3** A portion of the items should be held out for assessment, and the way the data were split should be described.
 
-[The judge should not be assessed on the items used to refine it. Where one person contributes several items, split by person so that nobody appears in both parts.]{.why}
+[The judge should not be assessed on the items used to refine it. Where one person contributes several items, splitting by person ensures that nobody appears in both parts.]{.why}
 :::
 
 ::: {#r2-4 .req}
-**2.4** Where the dataset is public, state that the judge may have encountered it in training.
+**2.4** Where the dataset is public, the possibility that the judge encountered it in training should be acknowledged.
 
 [Prior exposure could inflate agreement.]{.why}
 :::

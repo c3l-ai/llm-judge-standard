@@ -181,3 +181,6 @@ td, th { vertical-align: top; }
 .todo { background: #fdf3c7; border-radius: 2px; padding: 0 0.25rem; }
 .cap { display: block; font-size: 0.92rem; color: #4a4540; }
 #figure-1, #figure-2, #table-1 { margin: 2rem 0; scroll-margin-top: 5rem; }
+
+/*-- Placeholders in the templates --*/
+.ph { font-family: 'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.84em; line-height: 1.5; color: #4f5b8a; }

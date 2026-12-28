@@ -27,7 +27,7 @@ The framework covers judges that score items directly, such as an interview exce
 
 ## Where to start
 
-- **You want to validate a judge.** Go to the [blank templates](templates/blank.qmd) and use the requirements as you fill them in.
+- **You want to validate a judge.** Go to the [blank templates](templates/blank.qmd) and replace the placeholders, using the requirements as you go.
 - **You want to see one completed.** Read the worked examples on [cognitive engagement](templates/example.qmd) and [incivility in online comments](templates/example-incivility.qmd).
 - **You want a prompt to start from.** Browse the [existing evaluations](templates/evaluations.qmd) in SignalsLab.
 - **You want to understand the reasoning.** Read [the paper](paper/index.qmd).
@@ -36,10 +36,12 @@ The framework covers judges that score items directly, such as an interview exce
 ## How to read a requirement
 
 ::: {.req}
-**0.0** Requirements appear in a box like this one, with a number to use in comments. [open question]{.open-tag}
+**0.0** Each requirement appears in a box like this one, with a number to use in comments. [open question]{.open-tag}
 
 [A short reason follows. The tag marks a requirement that is linked to one of the [open questions](open-questions.qmd), where we most need other views.]{.why}
 :::
+
+Requirements are worded with *should*, following the *Standards for Educational and Psychological Testing* [@aera2014standards]. The word marks what is expected of every evaluation. A departure from a requirement should be explained in the [validation record](stages/record.qmd).
 
 ## How to comment
 

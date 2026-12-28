@@ -5,27 +5,27 @@ Every choice that affects the results is fixed and dated before the judge is ass
 The protocol builds on the guideline by @schmidt2020documenting for documenting instruments in the social and behavioural sciences, and adds the elements specific to an LLM judge.
 
 ::: {#r3-1 .req}
-**3.1** Document the instructions, the responses the judge may give, the scoring, and the handling of missing or invalid responses.
+**3.1** The instructions, the permitted responses, the scoring, and the handling of missing or invalid responses should be documented.
 :::
 
 ::: {#r3-2 .req}
-**3.2** Document the models, their exact versions, the dates of use and all sampling settings.
+**3.2** The models, their exact versions, the dates of use and all sampling settings should be documented.
 :::
 
 ::: {#r3-3 .req}
-**3.3** State the replication design, the number of calls and the number of judges. [open question]{.open-tag}
+**3.3** The replication design should be specified, together with the number of calls and the number of judges. [open question]{.open-tag}
 
 [A single judgement gives no indication of how much the result would change if the evaluation were repeated.]{.why}
 :::
 
 ::: {#r3-4 .req}
-**3.4** State in a validation plan which statistics will be reported, what level of agreement is adequate, and which error matters more.
+**3.4** A validation plan should specify the statistics to be reported, the level of agreement considered adequate and the type of error that matters more.
 
 [Two judges with the same overall agreement can make opposite mistakes.]{.why}
 :::
 
 ::: {#r3-5 .req}
-**3.5** Fix and date the protocol and the plan before the judge is run on the held-out items.
+**3.5** The protocol and the plan should be fixed and dated before the judge is run on the held-out items.
 :::
 
 ## Check
@@ -42,6 +42,6 @@ A dated version of both documents exists, in enough detail for someone else to r
 
 : Three replication designs {#tbl-designs}
 
-Use an odd number of calls or judges, so that ties cannot occur. Generalizability theory offers a basis for choosing how many of each are needed [@brennan2001generalizability; @cronbach1972dependability]. When judges differ from each other more than each judge differs from itself, adding judges helps more than adding calls. When the reverse is true, adding calls helps more.
+The number of calls or judges should be odd, so that ties cannot occur. Generalizability theory offers a basis for choosing how many of each are needed [@brennan2001generalizability; @cronbach1972dependability]. When judges differ from each other more than each judge differs from itself, adding judges helps more than adding calls. When the reverse is true, adding calls helps more.
 
 No design removes an error that every judge shares. Such errors show only against the human labels, which is why replication cannot replace Stage 4.
