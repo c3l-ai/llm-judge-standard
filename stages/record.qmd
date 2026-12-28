@@ -11,7 +11,7 @@ The validation record collects the evidence for one construct in one place. It a
 :::
 
 ::: {#v-3 .req}
-**V.3** Every check that was not passed should be reported, together with the action taken.
+**V.3** Any requirement that was not met should be reported, together with the action taken.
 
 [Readers need to know where a judge fell short, whatever its purpose.]{.why}
 :::

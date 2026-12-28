@@ -20,8 +20,8 @@ Reliability is assessed by repeating each judgement, using the replication desig
 [At a temperature of zero, repeated calls largely agree by design. Varying the wording tests whether the judgement depends on the construct or on the phrasing.]{.why}
 :::
 
-## Check
+::: {#r5-5 .req}
+**5.5** Disagreement should stay within the level set in the validation plan. [open question]{.open-tag}
 
-Judgements recur across calls, judges or wordings to the level stated in the validation plan. [open question]{.open-tag}
-
-If they do not, the source of the disagreement shows where to return. Disagreement within one judge points to the prompt. Disagreement between judges points to the construct specification, or to items that sit on a boundary.
+[Where it does not, its source shows what to revise. Disagreement within one judge points to the prompt. Disagreement between judges points to the construct specification, or to items that sit on a boundary.]{.why}
+:::

@@ -82,7 +82,7 @@ One table is completed for each construct after the assessment, with the four ta
 | 5.3 | Disagreement between judges | [\[x\]% of answers]{.ph} |
 | 6.1 | Versions of all components | [Model \[version\], prompt \[version\], settings \[version\], gold standard \[version\]]{.ph} |
 | 6.2, 6.4 | Triggers for re-assessment | [A change to the model, the prompt or the survey question. A fixed set of \[n\] answers is scored again every \[period\].]{.ph} |
-| V.3 | Checks not passed, and action taken | [Stage 4 was not passed at the first attempt. The boundary cases were revised and the judge was assessed again on new held-out answers. \[Or: every check was passed\]]{.ph} |
+| V.3 | Requirements not met, and action taken | [Requirement 4.6 was not met at the first attempt. The boundary cases were revised and the judge was assessed again on new held-out answers. \[Or: every requirement was met\]]{.ph} |
 | V.4 | Where the record is published | [\[Link or DOI\]]{.ph} |
 
 : {tbl-colwidths="[16,30,54]"}

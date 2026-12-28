@@ -2,20 +2,20 @@
 
 LLM judges now label social media posts, code interview data and score student work. There is no agreed way of establishing when their judgements can be trusted. This framework treats a judge as a measurement instrument that has to be **valid**, **reliable** and **stable**.
 
-It opens with a scope declaration, moves through six stages and closes with a validation record. Each stage ends with a check that must pass before the next begins. A failed check returns the work to an earlier stage.
+It opens with a scope declaration, moves through six stages and closes with a validation record. A judge that falls short returns to an earlier stage.
 
 ![The six-stage framework. Colours show which of the three requirements each stage serves. Stacked cards mark the work completed separately for each construct. Select the figure to enlarge it.](figures/framework.svg){width="100%" fig-alt="Flow diagram. Scope declaration leads to Stage 1 construct specification, Stage 2 gold standard, Stage 3 measurement protocol, Stage 4 validation, Stage 5 reliability and Stage 6 stability, ending in a validation record. Dashed arrows return from Stages 4, 5 and 6 to earlier stages."}
 
-| Step | Serves | Check that must pass | Completed |
+| Step | Serves | What it covers | Completed |
 |:--|:--|:----|:--|
-| [Scope declaration](stages/scope.qmd) | All three | None | Once |
-| [1. Construct specification](stages/stage-1.qmd) | Validity | Independent coders agree on the boundary cases | For each construct |
-| [2. Gold standard](stages/stage-2.qmd) | Validity | Human agreement is reported and held-out items are set aside | For each construct |
-| [3. Measurement protocol](stages/stage-3.qmd) | All three | The protocol and validation plan are fixed and dated | Once |
-| [4. Validation](stages/stage-4.qmd) | Validity | The judge meets the level of agreement set in the plan | For each construct |
-| [5. Reliability](stages/stage-5.qmd) | Reliability | Judgements recur across calls, judges or wordings | For each construct |
-| [6. Stability](stages/stage-6.qmd) | Stability | Components are versioned and triggers for re-assessment are declared | Once |
-| [Validation record](stages/record.qmd) | All three | The record is published | For each construct |
+| [Scope declaration](stages/scope.qmd) | All three | Data, constructs, purpose and what falls outside | Once |
+| [1. Construct specification](stages/stage-1.qmd) | Validity | Definition, levels, boundary cases and prompt | For each construct |
+| [2. Gold standard](stages/stage-2.qmd) | Validity | Human labels, their agreement and the held-out items | For each construct |
+| [3. Measurement protocol](stages/stage-3.qmd) | All three | Judges, settings, replication and validation plan | Once |
+| [4. Validation](stages/stage-4.qmd) | Validity | Agreement between the judge and the human labels | For each construct |
+| [5. Reliability](stages/stage-5.qmd) | Reliability | Agreement across repeated calls, judges or wordings | For each construct |
+| [6. Stability](stages/stage-6.qmd) | Stability | Versions of all components and triggers for re-assessment | Once |
+| [Validation record](stages/record.qmd) | All three | All of the above, published | For each construct |
 
 ::: {.callout-important title="This is a proposal, not yet a standard"}
 Version 0.1 was written by a single group. It becomes a standard only if a wider community agrees on it. [How it becomes a standard](process.qmd) describes that process.

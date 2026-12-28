@@ -19,7 +19,3 @@ Results hold for the configuration that was tested. This stage keeps the judge i
 
 [The accuracy of GPT-4 on one task fell from 84% to 51% between two versions released three months apart [@chen2023chatgpt].]{.why}
 :::
-
-## Check
-
-Every component has a version, and the triggers for re-assessment are declared.

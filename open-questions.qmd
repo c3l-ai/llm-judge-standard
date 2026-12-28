@@ -10,10 +10,10 @@ Comment on any of them. An example from your own work helps most.
 | Q2 | How much agreement between annotators is needed before their labels can serve as a gold standard? | [2.2](stages/stage-2.qmd#r2-2) |
 | Q3 | How should people who disagree for good reasons be represented, for constructs such as bias? | [2.2](stages/stage-2.qmd#r2-2) |
 | Q4 | How many calls and judges are enough? | [3.3](stages/stage-3.qmd#r3-3) |
-| Q5 | How close does a judge have to come to the agreement between annotators? | [Stage 4 check](stages/stage-4.qmd#check) |
+| Q5 | How close does a judge have to come to the agreement between annotators? | [4.6](stages/stage-4.qmd#r4-6) |
 | Q6 | How should that level vary with the purpose of the evaluation? | [S.3](stages/scope.qmd#s-3) |
 | Q7 | Which groups of people should results be reported for, and how many items does each need? | [4.5](stages/stage-4.qmd#r4-5) |
-| Q8 | How much disagreement between repeated judgements is acceptable? | [Stage 5 check](stages/stage-5.qmd#check) |
+| Q8 | How much disagreement between repeated judgements is acceptable? | [5.5](stages/stage-5.qmd#r5-5) |
 | Q9 | When does the wording of the prompt have to be varied? | [5.4](stages/stage-5.qmd#r5-4) |
 | Q10 | What should trigger re-assessment, and how often should an unchanged judge be checked? | [6.2](stages/stage-6.qmd#r6-2), [6.4](stages/stage-6.qmd#r6-4) |
 

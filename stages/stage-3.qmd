@@ -30,10 +30,6 @@ The protocol builds on the guideline by @schmidt2020documenting for documenting 
 [This follows the logic of preregistration, which separates what was planned from what was decided after seeing the results [@nosek2018preregistration]. The scope declaration, construct specification, protocol and plan can be registered together in a public registry, such as the Open Science Framework.]{.why}
 :::
 
-## Check
-
-A dated version of both documents exists, in enough detail for someone else to repeat the evaluation.
-
 ## Replication designs
 
 | Design | What runs | What it shows |

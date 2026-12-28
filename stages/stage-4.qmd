@@ -28,8 +28,8 @@ The judge is compared with the gold standard on the held-out items.
 [Agreement on one construct, or for one group, says little about another.]{.why}
 :::
 
-## Check
+::: {#r4-6 .req}
+**4.6** The judge should reach the level of agreement set in the validation plan. By default, its agreement with the human labels should be no lower than the agreement between annotators. [open question]{.open-tag}
 
-The judge reaches the level of agreement set in the validation plan. By default, its agreement with the human labels is no lower than the agreement between annotators. [open question]{.open-tag}
-
-If the judge falls short, the work returns to Stage 1 to revise the construct or to Stage 3 to revise the configuration. A revised judge needs held-out items that it has not been tested on.
+[Where the judge falls short, the construct is revised (Stage 1) or the configuration is revised (Stage 3). A revised judge needs held-out items that it has not been tested on.]{.why}
+:::

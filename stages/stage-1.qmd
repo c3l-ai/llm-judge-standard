@@ -27,7 +27,3 @@ A construct has to be defined precisely enough for independent coders to agree o
 
 [The wording of the prompt shapes what is measured.]{.why}
 :::
-
-## Check
-
-Coders who did not write the specification apply it to the boundary cases and agree. If they do not, the specification is revised and the check is repeated.

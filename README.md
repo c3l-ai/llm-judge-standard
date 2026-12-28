@@ -10,20 +10,20 @@ Centre for Change and Complexity in Learning (C3L) and School of Education, Adel
 
 LLM judges now label social media posts, code interview data and score student work. There is no agreed way of establishing when their judgements can be trusted. This framework treats a judge as a measurement instrument that has to be **valid**, **reliable** and **stable**.
 
-It opens with a scope declaration, moves through six stages and closes with a validation record. Each stage ends with a check that must pass before the next begins. A failed check returns the work to an earlier stage.
+It opens with a scope declaration, moves through six stages and closes with a validation record. A judge that falls short returns to an earlier stage.
 
 ![The six-stage framework, from scope declaration to validation record](figures/framework.png)
 
-| Step | Serves | Check that must pass | Completed |
+| Step | Serves | What it covers | Completed |
 |:--|:--|:----|:--|
-| [Scope declaration](https://c3l-ai.github.io/llm-judge-standard/stages/scope.html) | All three | None | Once |
-| [1. Construct specification](https://c3l-ai.github.io/llm-judge-standard/stages/stage-1.html) | Validity | Independent coders agree on the boundary cases | For each construct |
-| [2. Gold standard](https://c3l-ai.github.io/llm-judge-standard/stages/stage-2.html) | Validity | Human agreement is reported and held-out items are set aside | For each construct |
-| [3. Measurement protocol](https://c3l-ai.github.io/llm-judge-standard/stages/stage-3.html) | All three | The protocol and validation plan are fixed and dated | Once |
-| [4. Validation](https://c3l-ai.github.io/llm-judge-standard/stages/stage-4.html) | Validity | The judge meets the level of agreement set in the plan | For each construct |
-| [5. Reliability](https://c3l-ai.github.io/llm-judge-standard/stages/stage-5.html) | Reliability | Judgements recur across calls, judges or wordings | For each construct |
-| [6. Stability](https://c3l-ai.github.io/llm-judge-standard/stages/stage-6.html) | Stability | Components are versioned and triggers for re-assessment are declared | Once |
-| [Validation record](https://c3l-ai.github.io/llm-judge-standard/stages/record.html) | All three | The record is published | For each construct |
+| [Scope declaration](https://c3l-ai.github.io/llm-judge-standard/stages/scope.html) | All three | Data, constructs, purpose and what falls outside | Once |
+| [1. Construct specification](https://c3l-ai.github.io/llm-judge-standard/stages/stage-1.html) | Validity | Definition, levels, boundary cases and prompt | For each construct |
+| [2. Gold standard](https://c3l-ai.github.io/llm-judge-standard/stages/stage-2.html) | Validity | Human labels, their agreement and the held-out items | For each construct |
+| [3. Measurement protocol](https://c3l-ai.github.io/llm-judge-standard/stages/stage-3.html) | All three | Judges, settings, replication and validation plan | Once |
+| [4. Validation](https://c3l-ai.github.io/llm-judge-standard/stages/stage-4.html) | Validity | Agreement between the judge and the human labels | For each construct |
+| [5. Reliability](https://c3l-ai.github.io/llm-judge-standard/stages/stage-5.html) | Reliability | Agreement across repeated calls, judges or wordings | For each construct |
+| [6. Stability](https://c3l-ai.github.io/llm-judge-standard/stages/stage-6.html) | Stability | Versions of all components and triggers for re-assessment | Once |
+| [Validation record](https://c3l-ai.github.io/llm-judge-standard/stages/record.html) | All three | All of the above, published | For each construct |
 
 This is a proposal and it is open for comment. It becomes a standard only if a wider community agrees on it.
 
@@ -39,7 +39,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for what helps most.
 | Path | Content |
 |---|---|
 | `index.qmd` | The framework at a glance and how to take part |
-| `stages/` | Numbered requirements and a check for each stage |
+| `stages/` | Numbered requirements for each stage |
 | `templates/` | Blank templates, two worked examples and a guide to existing evaluations |
 | `paper/` | The full text of the paper |
 | `open-questions.qmd` | Where we most need other views |

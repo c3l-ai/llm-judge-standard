@@ -5,7 +5,7 @@ We propose a framework that treats an LLM judge as a measurement instrument. Lik
 ::: {#figure-1}
 ![](../figures/framework.svg){width="100%" fig-alt="The six-stage framework, from scope declaration to validation record"}
 
-[**Figure 1.** The six-stage framework for validating LLM judges. Each stage specifies a check that must pass before the next begins; a failed check returns the work to the stage that produced the problem. Colours indicate which of the three requirements each stage serves. Stages 1, 2, 4 and 5 are completed separately for each construct being judged.]{.cap}
+[**Figure 1.** The six-stage framework for validating LLM judges. Dashed arrows show where the work returns when a judge falls short. Colours indicate which of the three requirements each stage serves. Stages 1, 2, 4 and 5 are completed separately for each construct being judged.]{.cap}
 :::
 
 ## 3.1 The judge as a measurement instrument

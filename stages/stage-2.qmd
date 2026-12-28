@@ -25,7 +25,3 @@ For complex constructs, a suitable dataset often does not exist and has to be cr
 
 [Prior exposure could inflate agreement.]{.why}
 :::
-
-## Check
-
-Agreement between annotators is reported, and the held-out items have not been used to develop the judge.
