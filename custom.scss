@@ -184,3 +184,8 @@ td, th { vertical-align: top; }
 
 /*-- Placeholders in the templates --*/
 .ph { font-family: 'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.84em; line-height: 1.5; color: #4f5b8a; }
+
+/*-- Terms and definitions --*/
+.terms dt { font-weight: 600; margin-top: 1.1rem; }
+.terms dt span { scroll-margin-top: 5rem; }
+.terms dd { margin-left: 0; }

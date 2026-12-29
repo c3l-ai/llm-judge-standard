@@ -1,4 +1,4 @@
-# Worked example: cognitive engagement
+# Annex B: Cognitive engagement
 
 This example specifies cognitive engagement, using an adapted ICAP scheme [@chi2014icap]. It draws on a study of how postgraduate data science students engaged with a chatbot across four graded quizzes. The student turns quoted and the settings in the protocol and plan are illustrative.
 

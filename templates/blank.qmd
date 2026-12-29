@@ -1,4 +1,4 @@
-# Blank templates
+# Annex A: Templates
 
 Copy these tables into your own document and replace the placeholders. The numbers refer to the requirements. The scope, specification, protocol and plan are completed before the judge is assessed.
 

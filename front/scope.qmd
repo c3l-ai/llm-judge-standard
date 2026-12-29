@@ -1,0 +1,16 @@
+# Scope {.unnumbered}
+
+This standard specifies how to plan, carry out and report the validation of a large language model that is used as a judge in social science research and practice. It covers the validity, reliability and stability of the judgements.
+
+It applies to judges that score or label single items, such as an interview excerpt, an online comment or a learner's turn, on constructs that human annotators can also judge.
+
+It is intended for people who develop or use such judges, and for those who review, fund or rely on their results.
+
+It does not cover:
+
+- judges that compare two outputs and choose the better one
+- how to build or select a language model
+- whether a construct is worth measuring, or whether a decision based on the judgements is justified
+- ethical review and data protection, which continue to apply
+
+This page describes the scope of the standard. The [scope declaration](../stages/scope.qmd) describes the scope of one evaluation.

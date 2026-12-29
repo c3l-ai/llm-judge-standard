@@ -6,8 +6,9 @@ First public draft, open for comment.
 
 - Six stages, with a scope declaration and a validation record
 - Numbered requirements for each stage
-- Blank templates and worked examples on cognitive engagement and incivility
-- Ten open questions
+- Scope, terms and definitions, and conformance
+- Templates, worked examples on cognitive engagement and incivility, and a schema for the validation record
+- Eleven open questions
 - The full text of the paper
 - Links to existing SignalsLab evaluations
 

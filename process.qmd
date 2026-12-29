@@ -22,7 +22,3 @@ TRIPOD-LLM, the reporting guideline for studies that use LLMs in medicine, takes
 The composition of the panel, the number of rounds and the level of agreement that counts as consensus will be published here before the first round. Many Delphi studies have claimed consensus without setting that level in advance [@diamond2014defining]. The study will be reported using the ACCORD guideline [@gattrell2024accord].
 
 We want the panel to include researchers from across the social sciences, such as education, psychology, sociology, political science and communication, along with specialists in measurement, developers of LLM judges, and the practitioners and institutions that rely on the results.
-
-## Independence
-
-The standard is independent of any platform. SignalsLab, developed at C3L, is one implementation. The requirements can be met with other tools.

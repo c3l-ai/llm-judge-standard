@@ -1,4 +1,4 @@
-# Worked example: incivility in online comments
+# Annex C: Incivility in online comments
 
 This example specifies incivility in public comments on political news, a construct studied across communication, political science and sociology. It uses the scheme that @coe2014online developed for newspaper websites. The comments quoted and the settings in the protocol and plan are illustrative, and no judge has been assessed.
 

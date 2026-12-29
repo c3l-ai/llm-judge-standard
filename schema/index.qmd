@@ -1,0 +1,57 @@
+# Annex D: Schema for the validation record {.unnumbered}
+
+A validation record can be written as a document, using the [templates](../templates/blank.qmd), or as data. The schema defines the second form, so that software can create, check, exchange and compare records.
+
+[Schema](validation-record-0.1.schema.json){.btn .btn-outline-primary .btn-sm download="validation-record-0.1.schema.json"} [Example, planned](examples/planned.json){.btn .btn-outline-primary .btn-sm download="planned.json"} [Example, complete](examples/complete.json){.btn .btn-outline-primary .btn-sm download="complete.json"}
+
+The schema follows JSON Schema, draft 2020-12. Both examples are illustrative. The planned record follows the [incivility example](../templates/example-incivility.qmd). The complete record follows the example in the templates, and **its results are invented** so that software can be tested.
+
+## Two states of a record
+
+- **Planned.** Holds everything fixed before the judge is assessed. It can be registered in a public registry as it stands ([3.5](../stages/stage-3.qmd#r3-5)).
+- **Complete.** Adds the results, the arrangements for stability, any departures, and whether the judge is described as validated.
+
+A metric that is ready to use can also be shared as a record. The next person loads it and replaces only what differs for their data.
+
+## What a record contains
+
+| Section | Content | Requirements | Planned | Complete |
+|:--|:----|:--|:-|:-|
+| `scope` | Data, constructs, purpose, exclusions and type of judgement | S.1 to S.5 | Yes | Yes |
+| `construct` | Definition, context, scale, boundary cases and prompt | 1.1 to 1.5 | Yes | Yes |
+| `protocol` | Instructions, scoring, judges, settings and replication design | 3.1 to 3.3, 3.5 | Yes | Yes |
+| `plan` | Gold standard, data split, statistics and adequate agreement | 2.1 to 2.4, 3.4, 3.5 | Yes | Yes |
+| `results` | Outcomes, agreement, results by group and disagreement between repeated judgements | 4.2 to 4.5, 5.2 to 5.4 | No | Yes |
+| `stability` | Triggers and schedule for re-assessment | 6.2 to 6.4 | Optional | Yes |
+| `departures` | Requirements that were not met, with the explanation and the action taken | V.3 | Optional | Yes |
+| `judgeValidated` | Whether the judge is described as validated | V.4 | No | Yes |
+
+: {tbl-colwidths="[17,40,19,11,13]"}
+
+Component versions ([6.1](../stages/stage-6.qmd#r6-1)) are stored with each component. Each field in the schema carries a description and the number of its requirement.
+
+## What the schema checks
+
+The schema checks that a record is complete and consistent. For example:
+
+- every judge has an exact version and settings
+- agreement with the human labels has a confidence interval
+- a design with repeated calls reports disagreement within each judge, and a design with several judges reports disagreement between them
+- a judge is not described as validated where 4.6 or 5.5 was not met, or where the record has no public address
+
+It cannot tell whether the evidence is good. A valid file is not a claim of conformance. An evaluation can also conform where its record does not fit the schema, as long as the departures are explained.
+
+## Checking a record
+
+```bash
+pip install check-jsonschema
+check-jsonschema --schemafile https://c3l-ai.github.io/llm-judge-standard/schema/validation-record-0.1.schema.json my-record.json
+```
+
+A record that starts with the line below is also checked by many editors as it is written.
+
+```json
+"$schema": "https://c3l-ai.github.io/llm-judge-standard/schema/validation-record-0.1.schema.json"
+```
+
+The address includes the version of the standard and does not change, so records written for one version can still be checked after the next is published.

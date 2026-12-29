@@ -20,4 +20,4 @@ The validation record collects the evidence for one construct in one place. It a
 **V.4** The record should be published. A judge should be described as validated only where its record is public.
 :::
 
-A blank record is included with the [templates](../templates/blank.qmd).
+A blank record is included with the [templates](../templates/blank.qmd). The [schema](../schema/index.qmd) defines the same record as data.

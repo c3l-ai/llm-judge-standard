@@ -1,0 +1,255 @@
+{
+  "$schema": "https://c3l-ai.github.io/llm-judge-standard/schema/validation-record-0.1.schema.json",
+  "standardVersion": "0.1",
+  "title": "Trust in government in survey answers (example with invented values)",
+  "status": "complete",
+  "illustrative": true,
+  "location": "https://example.org/records/trust-in-government",
+  "scope": {
+    "data": "Answers to one open-ended question in a national survey",
+    "constructs": [
+      "Trust in government"
+    ],
+    "purpose": "Research on how trust varies between regions",
+    "effectOnPeople": "None. The results do not affect the people who answered.",
+    "outOfScope": [
+      "Trust in individual politicians",
+      "Whether an answer is factually accurate"
+    ],
+    "typeOfJudgement": "Direct scoring of single items"
+  },
+  "construct": {
+    "name": "Trust in government",
+    "definition": "The answer expresses confidence that the government acts in the public interest",
+    "source": "Example reference",
+    "context": "The survey question, followed by the full answer",
+    "scale": {
+      "type": "binary",
+      "questions": [
+        "Does the answer express confidence that the government acts in the public interest?"
+      ]
+    },
+    "notEvidence": [
+      "Support for a party or a policy",
+      "Satisfaction with a single service"
+    ],
+    "boundaryCases": [
+      {
+        "item": "They mean well but never deliver.",
+        "judgement": "Absent",
+        "reasoning": "Good intentions are acknowledged but confidence is not expressed."
+      }
+    ],
+    "prompt": {
+      "url": "https://example.org/prompts/trust-in-government/1.2",
+      "version": "1.2"
+    }
+  },
+  "protocol": {
+    "instructions": "The prompt, followed by the survey question and the answer to be judged",
+    "responses": "Yes or no, with a reason of one sentence",
+    "scoring": "The majority within each judge and then across judges",
+    "invalidResponses": "Repeated once, then sent to a human coder and reported",
+    "judges": [
+      {
+        "name": "judge-1",
+        "provider": "Example provider 1",
+        "model": "example-model-1",
+        "version": "2026-10-01",
+        "usedFrom": "2026-11-02",
+        "usedTo": "2026-11-06",
+        "settings": {
+          "temperature": 0.7,
+          "top_p": 1
+        }
+      },
+      {
+        "name": "judge-2",
+        "provider": "Example provider 2",
+        "model": "example-model-2",
+        "version": "2026-10-01",
+        "usedFrom": "2026-11-02",
+        "usedTo": "2026-11-06",
+        "settings": {
+          "temperature": 0.7,
+          "top_p": 1
+        }
+      },
+      {
+        "name": "judge-3",
+        "provider": "Example provider 3",
+        "model": "example-model-3",
+        "version": "2026-10-01",
+        "usedFrom": "2026-11-02",
+        "usedTo": "2026-11-06",
+        "settings": {
+          "temperature": 0.7,
+          "top_p": 1
+        }
+      }
+    ],
+    "replication": {
+      "design": "nested-panel",
+      "callsPerJudge": 5,
+      "judges": 3
+    },
+    "version": "1.0",
+    "fixedOn": "2026-10-20"
+  },
+  "plan": {
+    "goldStandard": {
+      "origin": "Survey answers coded for this study by two trained coders",
+      "items": 600,
+      "balance": [
+        {
+          "label": "Present",
+          "share": 0.36
+        },
+        {
+          "label": "Absent",
+          "share": 0.64
+        }
+      ],
+      "annotators": 2,
+      "publicDataset": false,
+      "version": "1.0"
+    },
+    "heldOutItems": 400,
+    "split": "One third for development and two thirds held out, split by person",
+    "development": "Written from the definition and revised twice on the development items",
+    "validityStatistics": [
+      "Gwet's AC1",
+      "Cohen's kappa"
+    ],
+    "reliabilityStatistics": [
+      "Share of items on which repeated calls disagree",
+      "Share of items on which the judges disagree"
+    ],
+    "adequateAgreement": "No lower than agreement between the two coders",
+    "acceptableDisagreement": "No more than 0.10 within a judge and 0.15 between judges",
+    "errorToMinimise": "Reading trust into neutral answers, as this would overstate trust in government",
+    "groups": [
+      "Metropolitan regions",
+      "Other regions"
+    ],
+    "fixedOn": "2026-10-20"
+  },
+  "results": {
+    "assessedOn": "2026-11-06",
+    "outcomes": [
+      {
+        "correctlyPresent": 128,
+        "falseAlarms": 17,
+        "missed": 15,
+        "correctlyAbsent": 240
+      }
+    ],
+    "agreementWithHumanLabels": [
+      {
+        "statistic": "Gwet's AC1",
+        "value": 0.85,
+        "lower": 0.8,
+        "upper": 0.9
+      },
+      {
+        "statistic": "Cohen's kappa",
+        "value": 0.83,
+        "lower": 0.77,
+        "upper": 0.88
+      }
+    ],
+    "agreementBetweenAnnotators": [
+      {
+        "statistic": "Gwet's AC1",
+        "value": 0.8,
+        "lower": 0.75,
+        "upper": 0.85
+      },
+      {
+        "statistic": "Cohen's kappa",
+        "value": 0.78,
+        "lower": 0.73,
+        "upper": 0.83
+      }
+    ],
+    "byGroup": [
+      {
+        "group": "Metropolitan regions",
+        "outcomes": {
+          "correctlyPresent": 66,
+          "falseAlarms": 9,
+          "missed": 7,
+          "correctlyAbsent": 118
+        },
+        "agreement": [
+          {
+            "statistic": "Gwet's AC1",
+            "value": 0.85,
+            "lower": 0.77,
+            "upper": 0.92
+          },
+          {
+            "statistic": "Cohen's kappa",
+            "value": 0.83,
+            "lower": 0.74,
+            "upper": 0.9
+          }
+        ]
+      },
+      {
+        "group": "Other regions",
+        "outcomes": {
+          "correctlyPresent": 62,
+          "falseAlarms": 8,
+          "missed": 8,
+          "correctlyAbsent": 122
+        },
+        "agreement": [
+          {
+            "statistic": "Gwet's AC1",
+            "value": 0.85,
+            "lower": 0.78,
+            "upper": 0.92
+          },
+          {
+            "statistic": "Cohen's kappa",
+            "value": 0.82,
+            "lower": 0.74,
+            "upper": 0.9
+          }
+        ]
+      }
+    ],
+    "disagreementWithinJudge": [
+      {
+        "judge": "judge-1",
+        "share": 0.04
+      },
+      {
+        "judge": "judge-2",
+        "share": 0.07
+      },
+      {
+        "judge": "judge-3",
+        "share": 0.05
+      }
+    ],
+    "disagreementBetweenJudges": 0.12
+  },
+  "stability": {
+    "triggers": [
+      "A change to a model",
+      "A change to the prompt",
+      "A change to the survey question"
+    ],
+    "schedule": "100 gold-standard items are scored again every three months"
+  },
+  "departures": [
+    {
+      "requirement": "1.5",
+      "explanation": "The prompt quotes answers that could identify people.",
+      "action": "The prompt is published with those answers replaced by paraphrases."
+    }
+  ],
+  "judgeValidated": true
+}

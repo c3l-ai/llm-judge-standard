@@ -1,0 +1,9 @@
+# Foreword {.unnumbered}
+
+This document is a working draft of a proposed standard. It was prepared by the Centre for Change and Complexity in Learning (C3L) at Adelaide University and has not been approved by any standards body.
+
+Version 0.1 was written by a single group. It becomes a standard only if a wider community agrees on it, through open comment followed by a Delphi study. [How it becomes a standard](../process.qmd) describes that process, and [Versions](../changelog.qmd) lists what has changed.
+
+The standard is independent of any platform. SignalsLab, developed at C3L, is one implementation, and the requirements can be met with other tools.
+
+It is published under the [Creative Commons Attribution 4.0 licence](https://creativecommons.org/licenses/by/4.0/) and can be used, adapted and shared with attribution.

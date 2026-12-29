@@ -3,6 +3,8 @@ project:
   output-dir: docs
   resources:
     - cite/*
+    - schema/*.json
+    - schema/examples/*.json
 
 book:
   title: "Validating LLM Judges in the Social Sciences"
@@ -41,7 +43,11 @@ book:
 
   chapters:
     - index.qmd
-    - part: "The requirements"
+    - front/foreword.qmd
+    - front/introduction.qmd
+    - front/scope.qmd
+    - front/terms.qmd
+    - part: "Requirements"
       chapters:
         - stages/scope.qmd
         - stages/stage-1.qmd
@@ -51,19 +57,22 @@ book:
         - stages/stage-5.qmd
         - stages/stage-6.qmd
         - stages/record.qmd
-    - part: "Templates and evaluations"
+        - stages/conformance.qmd
+    - part: "Annexes"
       chapters:
         - templates/blank.qmd
         - templates/example.qmd
         - templates/example-incivility.qmd
-        - templates/evaluations.qmd
-    - part: paper/index.qmd
+        - schema/index.qmd
+    - part: "Background"
       chapters:
+        - paper/index.qmd
         - paper/1-introduction.qmd
         - paper/2-related-work.qmd
         - paper/3-framework.qmd
         - paper/4-use-case.qmd
         - paper/5-discussion.qmd
+        - templates/evaluations.qmd
     - part: "Taking part"
       chapters:
         - open-questions.qmd

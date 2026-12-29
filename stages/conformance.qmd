@@ -1,0 +1,28 @@
+# Conformance {.unnumbered}
+
+Conformance is claimed for an evaluation. It means that the evaluation followed the standard and that readers can see where it did not.
+
+An evaluation conforms to this standard when:
+
+1. each requirement was met, or the departure is explained in the validation record ([V.3](record.qmd#v-3))
+2. a validation record is published for each construct ([V.4](record.qmd#v-4))
+3. the claim names the version of the standard. [open question]{.open-tag}
+
+## Conforming and validated
+
+A conforming evaluation can still show that a judge falls short. The two claims are separate.
+
+| Claim | Applies to | What it takes |
+|:--|:--|:----|
+| The evaluation **conforms** | The evaluation | The three conditions above |
+| The judge is **validated** | One judge configuration, for one construct and scope | A conforming evaluation in which [4.6](stage-4.qmd#r4-6) and [5.5](stage-5.qmd#r5-5) were met |
+
+A judge that has changed is no longer described as validated until it has been assessed again ([6.3](stage-6.qmd#r6-3)).
+
+## Wording a claim
+
+> This evaluation conforms to *Validating LLM Judges in the Social Sciences*, version 0.1. The validation record is available at [\[link or DOI\]]{.ph}.
+
+> The judge was validated for [\[construct\]]{.ph} in [\[data\]]{.ph}, following *Validating LLM Judges in the Social Sciences*, version 0.1. The validation record is available at [\[link or DOI\]]{.ph}.
+
+Claims are made by the authors of the evaluation. No organisation certifies them.

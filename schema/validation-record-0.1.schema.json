@@ -1,0 +1,1146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://c3l-ai.github.io/llm-judge-standard/schema/validation-record-0.1.schema.json",
+  "title": "Validation record for an LLM judge",
+  "description": "One record for one construct, following Validating LLM Judges in the Social Sciences, version 0.1. A planned record holds everything fixed before the judge is assessed. A complete record adds the results. All shares and agreement values are written as decimals, such as 0.85.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Address of this schema."
+    },
+    "standardVersion": {
+      "const": "0.1",
+      "description": "Version of the standard that the record follows."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Short title of the evaluation."
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "complete"
+      ],
+      "description": "Planned before the judge is assessed, complete afterwards."
+    },
+    "illustrative": {
+      "type": "boolean",
+      "default": false,
+      "description": "True where the record is an example and no such study was carried out."
+    },
+    "authors": {
+      "type": "array",
+      "description": "People responsible for the evaluation.",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Name."
+      }
+    },
+    "location": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Public address of the record, such as a DOI.",
+      "format": "uri",
+      "$comment": "Requirement V.4"
+    },
+    "scope": {
+      "type": "object",
+      "description": "Scope declaration.",
+      "properties": {
+        "data": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Data to be judged.",
+          "$comment": "Requirement S.1"
+        },
+        "constructs": {
+          "type": "array",
+          "description": "All constructs measured in the evaluation.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Name of a construct."
+          },
+          "uniqueItems": true,
+          "minItems": 1,
+          "$comment": "Requirement S.2"
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the judgements are used for.",
+          "$comment": "Requirement S.3"
+        },
+        "effectOnPeople": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Any effect on the people involved, or a statement that there is none.",
+          "$comment": "Requirement S.3"
+        },
+        "outOfScope": {
+          "type": "array",
+          "description": "Data, uses and claims that fall outside the scope.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "description": "One exclusion."
+          },
+          "minItems": 1,
+          "$comment": "Requirement S.4"
+        },
+        "typeOfJudgement": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Type of judgement, such as direct scoring of single items.",
+          "$comment": "Requirement S.5"
+        }
+      },
+      "required": [
+        "data",
+        "constructs",
+        "purpose",
+        "effectOnPeople",
+        "outOfScope",
+        "typeOfJudgement"
+      ],
+      "additionalProperties": false
+    },
+    "construct": {
+      "type": "object",
+      "description": "Construct specification.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Name of the construct, as given in the scope.",
+          "$comment": "Requirement 1.1"
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Definition of the construct.",
+          "$comment": "Requirement 1.1"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Reference for the definition.",
+          "$comment": "Requirement 1.1"
+        },
+        "context": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the judge reads with each item.",
+          "$comment": "Requirement 1.2"
+        },
+        "scale": {
+          "type": "object",
+          "description": "Scale on which the construct is judged.",
+          "properties": {
+            "type": {
+              "enum": [
+                "binary",
+                "ordered-levels",
+                "several-features"
+              ],
+              "description": "Binary, a series of ordered levels, or several features that can occur together."
+            },
+            "levels": {
+              "type": "array",
+              "description": "Names of the levels, lowest first, or of the features.",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Name of a level or feature."
+              },
+              "minItems": 2
+            },
+            "questions": {
+              "type": "array",
+              "description": "Questions the judge answers about each item.",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "description": "One question."
+              },
+              "minItems": 1
+            },
+            "rule": {
+              "type": "string",
+              "minLength": 1,
+              "description": "How the answers combine into one result, where there are several questions."
+            }
+          },
+          "required": [
+            "type",
+            "questions"
+          ],
+          "additionalProperties": false,
+          "if": {
+            "properties": {
+              "type": {
+                "const": "binary"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "else": {
+            "required": [
+              "levels",
+              "rule"
+            ]
+          },
+          "$comment": "Requirement 1.3"
+        },
+        "notEvidence": {
+          "type": "array",
+          "description": "Features that do not count as evidence of the construct.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "description": "One feature."
+          },
+          "minItems": 1,
+          "$comment": "Requirement 1.4"
+        },
+        "boundaryCases": {
+          "type": "array",
+          "description": "Items close to the limit of the construct.",
+          "items": {
+            "type": "object",
+            "description": "One boundary case.",
+            "properties": {
+              "item": {
+                "type": "string",
+                "minLength": 1,
+                "description": "The item."
+              },
+              "judgement": {
+                "type": "string",
+                "minLength": 1,
+                "description": "How it should be judged."
+              },
+              "reasoning": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Why."
+              }
+            },
+            "required": [
+              "item",
+              "judgement",
+              "reasoning"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "$comment": "Requirement 1.4"
+        },
+        "prompt": {
+          "type": "object",
+          "description": "The exact prompt, as text or as a link to a fixed version.",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Full text of the prompt."
+            },
+            "url": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Address of the exact version.",
+              "format": "uri"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Version of the prompt.",
+              "$comment": "Requirement 6.1"
+            }
+          },
+          "required": [
+            "version"
+          ],
+          "additionalProperties": false,
+          "anyOf": [
+            {
+              "required": [
+                "text"
+              ]
+            },
+            {
+              "required": [
+                "url"
+              ]
+            }
+          ],
+          "$comment": "Requirement 1.5"
+        }
+      },
+      "required": [
+        "name",
+        "definition",
+        "source",
+        "context",
+        "scale",
+        "notEvidence",
+        "boundaryCases",
+        "prompt"
+      ],
+      "additionalProperties": false
+    },
+    "protocol": {
+      "type": "object",
+      "description": "Measurement protocol.",
+      "properties": {
+        "instructions": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What is sent to the judge, and in what order.",
+          "$comment": "Requirement 3.1"
+        },
+        "responses": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Responses the judge is permitted to give.",
+          "$comment": "Requirement 3.1"
+        },
+        "scoring": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How responses become one result for each item.",
+          "$comment": "Requirement 3.1"
+        },
+        "invalidResponses": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How missing or invalid responses are handled.",
+          "$comment": "Requirement 3.1"
+        },
+        "judges": {
+          "type": "array",
+          "description": "Every judge used.",
+          "items": {
+            "$ref": "#/$defs/judge"
+          },
+          "minItems": 1,
+          "$comment": "Requirement 3.2"
+        },
+        "replication": {
+          "type": "object",
+          "description": "Replication design.",
+          "properties": {
+            "design": {
+              "enum": [
+                "consensus",
+                "panel",
+                "nested-panel",
+                "none"
+              ],
+              "description": "Consensus repeats one judge. Panel runs several judges once each. Nested Panel repeats several judges."
+            },
+            "callsPerJudge": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Calls to each judge for each item."
+            },
+            "judges": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Number of judges."
+            },
+            "wordings": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Number of equivalent wordings of the prompt.",
+              "default": 1
+            }
+          },
+          "required": [
+            "design",
+            "callsPerJudge",
+            "judges"
+          ],
+          "additionalProperties": false,
+          "$comment": "Requirement 3.3"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Version of the protocol.",
+          "$comment": "Requirement 3.5"
+        },
+        "fixedOn": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Date on which the protocol was fixed.",
+          "format": "date",
+          "$comment": "Requirement 3.5"
+        },
+        "registration": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Address of the public registration, where there is one.",
+          "format": "uri",
+          "$comment": "Requirement 3.5"
+        }
+      },
+      "required": [
+        "instructions",
+        "responses",
+        "scoring",
+        "invalidResponses",
+        "judges",
+        "replication",
+        "version",
+        "fixedOn"
+      ],
+      "additionalProperties": false
+    },
+    "plan": {
+      "type": "object",
+      "description": "Validation plan.",
+      "properties": {
+        "goldStandard": {
+          "type": "object",
+          "description": "Human labels used as the reference.",
+          "properties": {
+            "origin": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Where the items and the labels come from.",
+              "$comment": "Requirement 2.1"
+            },
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Number of labelled items.",
+              "$comment": "Requirement 2.1"
+            },
+            "balance": {
+              "type": "array",
+              "description": "Share of items with each label.",
+              "items": {
+                "type": "object",
+                "description": "One label.",
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "The label."
+                  },
+                  "share": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "description": "Share of items with this label."
+                  }
+                },
+                "required": [
+                  "label",
+                  "share"
+                ],
+                "additionalProperties": false
+              },
+              "$comment": "Requirement 2.1"
+            },
+            "annotators": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Number of annotators who label each item independently.",
+              "$comment": "Requirement 2.2"
+            },
+            "publicDataset": {
+              "type": "boolean",
+              "description": "Whether the items or labels are publicly available.",
+              "$comment": "Requirement 2.4"
+            },
+            "possibleExposure": {
+              "type": "string",
+              "minLength": 1,
+              "description": "What is known about whether the judge encountered the data in training.",
+              "$comment": "Requirement 2.4"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Version of the gold standard.",
+              "$comment": "Requirement 6.1"
+            }
+          },
+          "required": [
+            "origin",
+            "items",
+            "annotators",
+            "publicDataset",
+            "version"
+          ],
+          "additionalProperties": false,
+          "if": {
+            "properties": {
+              "publicDataset": {
+                "const": true
+              }
+            },
+            "required": [
+              "publicDataset"
+            ]
+          },
+          "then": {
+            "required": [
+              "possibleExposure"
+            ]
+          }
+        },
+        "heldOutItems": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of items held out for assessment.",
+          "$comment": "Requirement 2.3"
+        },
+        "split": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How the items were split between development and assessment.",
+          "$comment": "Requirement 2.3"
+        },
+        "development": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How the prompt was written and revised, and on which items.",
+          "$comment": "Requirement 2.3"
+        },
+        "validityStatistics": {
+          "type": "array",
+          "description": "Statistics used to compare the judge with the human labels.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Name of a statistic."
+          },
+          "minItems": 1,
+          "$comment": "Requirement 3.4"
+        },
+        "reliabilityStatistics": {
+          "type": "array",
+          "description": "Statistics used to assess reliability.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Name of a statistic."
+          },
+          "minItems": 1,
+          "$comment": "Requirement 3.4"
+        },
+        "adequateAgreement": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Level of agreement with the human labels that is considered adequate.",
+          "$comment": "Requirement 3.4"
+        },
+        "acceptableDisagreement": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Level of disagreement between repeated judgements that is considered acceptable.",
+          "$comment": "Requirement 3.4"
+        },
+        "errorToMinimise": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The type of error that matters more, and why.",
+          "$comment": "Requirement 3.4"
+        },
+        "groups": {
+          "type": "array",
+          "description": "Groups of people for whom results are reported separately, where the scope includes them.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Name of a group."
+          },
+          "$comment": "Requirement 4.5"
+        },
+        "fixedOn": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Date on which the plan was fixed.",
+          "format": "date",
+          "$comment": "Requirement 3.5"
+        }
+      },
+      "required": [
+        "goldStandard",
+        "heldOutItems",
+        "split",
+        "development",
+        "validityStatistics",
+        "reliabilityStatistics",
+        "adequateAgreement",
+        "acceptableDisagreement",
+        "errorToMinimise",
+        "fixedOn"
+      ],
+      "additionalProperties": false
+    },
+    "results": {
+      "type": "object",
+      "description": "Results of Stages 4 and 5.",
+      "properties": {
+        "outcomes": {
+          "type": "array",
+          "description": "Full table of outcomes on the held-out items, one entry for each question the judge answers.",
+          "items": {
+            "$ref": "#/$defs/outcomes"
+          },
+          "minItems": 1,
+          "$comment": "Requirement 4.2"
+        },
+        "agreementWithHumanLabels": {
+          "type": "array",
+          "description": "Agreement between the judge and the human labels, with confidence intervals.",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/agreement"
+              },
+              {
+                "required": [
+                  "lower",
+                  "upper"
+                ]
+              }
+            ]
+          },
+          "minItems": 1,
+          "$comment": "Requirement 4.3"
+        },
+        "agreementBetweenAnnotators": {
+          "type": "array",
+          "description": "Agreement between annotators, before disagreements were resolved.",
+          "items": {
+            "$ref": "#/$defs/agreement"
+          },
+          "minItems": 1,
+          "$comment": "Requirement 4.3"
+        },
+        "byGroup": {
+          "type": "array",
+          "description": "Results for each group named in the plan.",
+          "items": {
+            "type": "object",
+            "description": "One group.",
+            "properties": {
+              "group": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Name of the group."
+              },
+              "outcomes": {
+                "$ref": "#/$defs/outcomes"
+              },
+              "agreement": {
+                "type": "array",
+                "description": "Agreement for this group.",
+                "items": {
+                  "$ref": "#/$defs/agreement"
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "group",
+              "outcomes",
+              "agreement"
+            ],
+            "additionalProperties": false
+          },
+          "$comment": "Requirement 4.5"
+        },
+        "disagreementWithinJudge": {
+          "type": "array",
+          "description": "Share of items on which repeated calls to one judge disagree.",
+          "items": {
+            "type": "object",
+            "description": "One judge.",
+            "properties": {
+              "judge": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Name of the judge, as given in the protocol."
+              },
+              "share": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "Share of items."
+              }
+            },
+            "required": [
+              "judge",
+              "share"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "$comment": "Requirement 5.2"
+        },
+        "disagreementBetweenJudges": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Share of items on which the judges disagree.",
+          "$comment": "Requirement 5.3"
+        },
+        "disagreementBetweenWordings": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Share of items on which equivalent wordings of the prompt disagree.",
+          "$comment": "Requirement 5.4"
+        },
+        "assessedOn": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Date of the assessment.",
+          "format": "date"
+        }
+      },
+      "required": [
+        "outcomes",
+        "agreementWithHumanLabels",
+        "agreementBetweenAnnotators",
+        "assessedOn"
+      ],
+      "additionalProperties": false
+    },
+    "stability": {
+      "type": "object",
+      "description": "Stability of the judge.",
+      "properties": {
+        "triggers": {
+          "type": "array",
+          "description": "Changes that trigger re-assessment.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "description": "One change."
+          },
+          "minItems": 1,
+          "$comment": "Requirement 6.2"
+        },
+        "schedule": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How often a fixed set of items is scored again, and which items.",
+          "$comment": "Requirement 6.4"
+        },
+        "previousRecord": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Address of the record that this one replaces, after a re-assessment.",
+          "format": "uri",
+          "$comment": "Requirement 6.3"
+        }
+      },
+      "required": [
+        "triggers"
+      ],
+      "additionalProperties": false
+    },
+    "departures": {
+      "type": "array",
+      "description": "Requirements that were not met. An empty list states that every requirement was met.",
+      "items": {
+        "type": "object",
+        "description": "One departure.",
+        "properties": {
+          "requirement": {
+            "enum": [
+              "S.1",
+              "S.2",
+              "S.3",
+              "S.4",
+              "S.5",
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "V.1",
+              "V.2",
+              "V.3",
+              "V.4"
+            ],
+            "description": "Number of the requirement."
+          },
+          "explanation": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Why the requirement was not met."
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Action taken."
+          }
+        },
+        "required": [
+          "requirement",
+          "explanation",
+          "action"
+        ],
+        "additionalProperties": false
+      },
+      "$comment": "Requirement V.3"
+    },
+    "judgeValidated": {
+      "type": "boolean",
+      "description": "Whether the judge is described as validated for this construct and scope. False where requirement 4.6 or 5.5 was not met.",
+      "$comment": "Requirement V.4"
+    }
+  },
+  "required": [
+    "standardVersion",
+    "title",
+    "status",
+    "scope",
+    "construct",
+    "protocol",
+    "plan"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "complete"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "results",
+          "stability",
+          "departures",
+          "judgeValidated"
+        ]
+      },
+      "else": {
+        "properties": {
+          "results": false,
+          "judgeValidated": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "complete"
+          },
+          "protocol": {
+            "properties": {
+              "replication": {
+                "properties": {
+                  "design": {
+                    "enum": [
+                      "consensus",
+                      "nested-panel"
+                    ]
+                  }
+                },
+                "required": [
+                  "design"
+                ]
+              }
+            },
+            "required": [
+              "replication"
+            ]
+          }
+        },
+        "required": [
+          "status",
+          "protocol"
+        ]
+      },
+      "then": {
+        "properties": {
+          "results": {
+            "required": [
+              "disagreementWithinJudge"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "complete"
+          },
+          "protocol": {
+            "properties": {
+              "replication": {
+                "properties": {
+                  "design": {
+                    "enum": [
+                      "panel",
+                      "nested-panel"
+                    ]
+                  }
+                },
+                "required": [
+                  "design"
+                ]
+              }
+            },
+            "required": [
+              "replication"
+            ]
+          }
+        },
+        "required": [
+          "status",
+          "protocol"
+        ]
+      },
+      "then": {
+        "properties": {
+          "results": {
+            "required": [
+              "disagreementBetweenJudges"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "departures": {
+            "contains": {
+              "properties": {
+                "requirement": {
+                  "enum": [
+                    "4.6",
+                    "5.5"
+                  ]
+                }
+              },
+              "required": [
+                "requirement"
+              ]
+            }
+          }
+        },
+        "required": [
+          "departures"
+        ]
+      },
+      "then": {
+        "properties": {
+          "judgeValidated": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "judgeValidated": {
+            "const": true
+          }
+        },
+        "required": [
+          "judgeValidated"
+        ]
+      },
+      "then": {
+        "required": [
+          "location"
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "judge": {
+      "type": "object",
+      "description": "One judge.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Short name used in the results."
+        },
+        "provider": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Provider of the model."
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Name of the model."
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Exact version of the model."
+        },
+        "usedFrom": {
+          "type": "string",
+          "minLength": 1,
+          "description": "First date of use.",
+          "format": "date"
+        },
+        "usedTo": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Last date of use.",
+          "format": "date"
+        },
+        "settings": {
+          "type": "object",
+          "minProperties": 1,
+          "description": "All sampling settings, such as temperature.",
+          "additionalProperties": {
+            "type": [
+              "number",
+              "string",
+              "boolean",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "name",
+        "provider",
+        "model",
+        "version",
+        "settings"
+      ],
+      "additionalProperties": false
+    },
+    "agreement": {
+      "type": "object",
+      "description": "One agreement statistic.",
+      "properties": {
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Question the value refers to. Left out for the construct as a whole."
+        },
+        "statistic": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Name of the statistic."
+        },
+        "value": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1,
+          "description": "Value."
+        },
+        "lower": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1,
+          "description": "Lower limit of the interval."
+        },
+        "upper": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1,
+          "description": "Upper limit of the interval."
+        },
+        "confidence": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "exclusiveMaximum": 1,
+          "default": 0.95,
+          "description": "Confidence level."
+        }
+      },
+      "required": [
+        "statistic",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "outcomes": {
+      "type": "object",
+      "description": "Table of outcomes for one question.",
+      "properties": {
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Question the table refers to. Left out for the construct as a whole."
+        },
+        "correctlyPresent": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Judge and human labels both say present."
+        },
+        "falseAlarms": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Judge says present, human labels say absent."
+        },
+        "missed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Judge says absent, human labels say present."
+        },
+        "correctlyAbsent": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Judge and human labels both say absent."
+        }
+      },
+      "required": [
+        "correctlyPresent",
+        "falseAlarms",
+        "missed",
+        "correctlyAbsent"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -39,8 +39,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for what helps most.
 | Path | Content |
 |---|---|
 | `index.qmd` | The framework at a glance and how to take part |
-| `stages/` | Numbered requirements for each stage |
-| `templates/` | Blank templates, two worked examples and a guide to existing evaluations |
+| `front/` | Foreword, introduction, scope, and terms and definitions |
+| `stages/` | Numbered requirements for each stage, and conformance |
+| `templates/` | Templates, two worked examples and a guide to existing evaluations |
+| `schema/` | JSON Schema for the validation record, with two examples |
 | `paper/` | The full text of the paper |
 | `open-questions.qmd` | Where we most need other views |
 | `process.qmd` | How the draft becomes a standard |
@@ -69,7 +71,7 @@ Install [Quarto](https://quarto.org/docs/get-started/), then run `quarto preview
 
 Other formats: [BibTeX](cite/validating-llm-judges.bib), [RIS](cite/validating-llm-judges.ris), [EndNote](cite/validating-llm-judges.enw), [CSL JSON](cite/validating-llm-judges.json). Please cite the version number, as the requirements will change.
 
-When the version changes, update the files in `cite/`, `CITATION.cff`, this section and the APA entry in `index.qmd`.
+When the version changes, update the files in `cite/`, `CITATION.cff`, this section and the APA entry in `index.qmd`. Add a new schema file for the new version and keep the old one.
 
 ## Licence
 

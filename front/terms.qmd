@@ -1,0 +1,66 @@
+# Terms and definitions {.unnumbered}
+
+These terms have the following meanings throughout the standard.
+
+::: {.terms}
+
+[annotator]{#term-annotator}
+:   person who labels items by applying a construct specification, independently of other annotators
+
+[boundary case]{#term-boundary-case}
+:   item that sits close to the limit of a construct, or between two of its levels
+
+[configuration]{#term-configuration}
+:   particular combination of model, prompt, settings and gold standard to which the evidence of validity and reliability applies
+
+[construct]{#term-construct}
+:   quality or attribute to be recognised in an item, such as cognitive engagement or incivility
+
+[drift]{#term-drift}
+:   change over time in the results of a judge, caused by a change in the model or in the data being judged
+
+[evaluation]{#term-evaluation}
+:   one complete application of this standard, from the scope declaration to a validation record for each construct
+
+[gold standard]{#term-gold-standard}
+:   set of items with human labels, and a known level of agreement between annotators, used as the reference for a judge
+
+[held-out items]{#term-held-out-items}
+:   items in the gold standard that are not used to develop or refine the judge
+
+[item]{#term-item}
+:   single unit of data to be judged
+
+[judge]{#term-judge}
+:   large language model used, with a given prompt and settings, to score or label items
+
+[judgement]{#term-judgement}
+:   score or label that a judge returns for an item
+
+[measurement protocol]{#term-measurement-protocol}
+:   fixed description of how the judge is run, including its instructions, permitted responses, scoring, settings and replication design
+
+[re-assessment]{#term-re-assessment}
+:   repeat of the validation and reliability stages after a change
+
+[reliability]{#term-reliability}
+:   degree to which a judgement recurs when it is repeated across calls, judges or equivalent wordings of the prompt
+
+[replication design]{#term-replication-design}
+:   arrangement for repeating judgements, defined by the number of calls and the number of judges
+
+[stability]{#term-stability}
+:   degree to which evidence of validity and reliability continues to hold over time
+
+[validation plan]{#term-validation-plan}
+:   statement, fixed before the assessment, of how the judge is assessed and what level of agreement is considered adequate
+
+[validation record]{#term-validation-record}
+:   collected evidence for one construct, from the scope declaration to the results
+
+[validity]{#term-validity}
+:   degree to which evidence supports interpreting the judgements as measures of the construct
+
+:::
+
+The definitions of validity and reliability are adapted for LLM judges from established use in measurement [@aera2014standards; @kane2013validating; @messick1995validity].

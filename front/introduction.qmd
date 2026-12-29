@@ -1,0 +1,26 @@
+# Introduction {.unnumbered}
+
+Large language models now label, code and score data across the social sciences. Studies differ in how they establish whether these judgements can be trusted, which makes their results hard to compare. This standard sets out a common way to do it.
+
+It treats an LLM judge as a measurement instrument. Like any other instrument, a judge has to be **valid** and **reliable** [@aera2014standards]. A judge can also change after it has been validated, as providers update the model and the data being judged shift. It therefore has to be **stable** as well.
+
+[The paper](../paper/index.qmd) gives the full reasoning and reviews earlier work.
+
+## How the standard is organised
+
+| Part | Content | Status |
+|:--|:----|:---|
+| [Scope](scope.qmd), [Terms and definitions](terms.qmd) | What the standard covers and what its words mean | Part of the standard |
+| [Requirements](../stages/scope.qmd) and [Conformance](../stages/conformance.qmd) | What is expected of an evaluation, and what it takes to claim conformance | Part of the standard |
+| [Annexes](../templates/blank.qmd) | Templates, worked examples and a schema for the validation record | Guidance |
+| [Background](../paper/index.qmd) | The paper and existing evaluations | Guidance |
+
+## How to read a requirement
+
+::: {.req}
+**0.0** Each requirement appears in a box like this one, with a number to use in comments and citations. [open question]{.open-tag}
+
+[A short reason follows, as guidance. The tag marks a requirement that is linked to one of the [open questions](../open-questions.qmd), where we most need other views.]{.why}
+:::
+
+Requirements are worded with *should*, following the *Standards for Educational and Psychological Testing* [@aera2014standards]. The word marks what is expected of every evaluation. [Conformance](../stages/conformance.qmd) explains what happens when a requirement is not met.
