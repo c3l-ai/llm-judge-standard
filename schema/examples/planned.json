@@ -1,11 +1,15 @@
 {
   "$schema": "https://c3l-ai.github.io/llm-judge-standard/schema/validation-record-0.1.schema.json",
   "standardVersion": "0.1",
+  "id": "example-incivility",
   "title": "Incivility in comments on political news (example)",
   "status": "planned",
   "illustrative": true,
   "scope": {
     "data": "Public comments on political articles from a news website",
+    "languages": [
+      "en"
+    ],
     "constructs": [
       "Incivility"
     ],

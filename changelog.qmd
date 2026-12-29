@@ -2,14 +2,20 @@
 
 ## 0.1 (working draft) {.unnumbered}
 
-First public draft, open for comment.
+First public draft, open for comment. It is still being prepared, and its text can change until the comment period opens.
 
 - Six stages, with a scope declaration and a validation record
 - Numbered requirements for each stage
 - Scope, terms and definitions, and conformance
 - Templates, worked examples on cognitive engagement and incivility, and a schema for the validation record
-- Eleven open questions
+- Links to other standards
+- Twelve open questions
 - The full text of the paper
 - Links to existing SignalsLab evaluations
 
-Requirement numbers stay fixed within a version. When a requirement is removed, its number is not reused.
+## How versions work {.unnumbered}
+
+- **A published version does not change.** Version 0.1 is fixed when the comment period opens, and tagged in the [repository](https://github.com/c3l-ai/llm-judge-standard/tags). Corrections and revisions go into the next version.
+- **Earlier versions stay available.** Someone who reads a citation to requirement 2.3 in version 0.1 can still find the wording that was cited.
+- **Requirement numbers are not reused.** When a requirement is removed, its number is retired.
+- **Each version has its own schema**, at an address that includes the version number.

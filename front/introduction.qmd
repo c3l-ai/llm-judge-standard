@@ -12,7 +12,7 @@ It treats an LLM judge as a measurement instrument. Like any other instrument, a
 |:--|:----|:---|
 | [Scope](scope.qmd), [Terms and definitions](terms.qmd) | What the standard covers and what its words mean | Part of the standard |
 | [Requirements](../stages/scope.qmd) and [Conformance](../stages/conformance.qmd) | What is expected of an evaluation, and what it takes to claim conformance | Part of the standard |
-| [Annexes](../templates/blank.qmd) | Templates, worked examples and a schema for the validation record | Guidance |
+| [Annexes](../templates/blank.qmd) | Templates, worked examples, a schema for the validation record and links to other standards | Guidance |
 | [Background](../paper/index.qmd) | The paper and existing evaluations | Guidance |
 
 ## How to read a requirement

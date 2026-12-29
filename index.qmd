@@ -27,7 +27,7 @@ Version 0.1 was written by a single group. It becomes a standard only if a wider
 - **You want to validate a judge.** Go to the [templates](templates/blank.qmd) and replace the placeholders, using the [requirements](stages/scope.qmd) as you go.
 - **You want to see one completed.** Read the worked examples on [cognitive engagement](templates/example.qmd) and [incivility in online comments](templates/example-incivility.qmd).
 - **You want a prompt to start from.** Browse the [existing evaluations](templates/evaluations.qmd) in SignalsLab.
-- **You are building software.** Use the [schema](schema/index.qmd) for the validation record.
+- **You are building software.** Use the [schema](schema/index.qmd) for the validation record, and see how it [links to other standards](front/related.qmd).
 - **You want to understand the reasoning.** Read [the paper](paper/index.qmd).
 - **You want to shape the standard.** Go to the [open questions](open-questions.qmd).
 

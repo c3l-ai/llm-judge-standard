@@ -11,6 +11,15 @@ This is a draft for comment, and disagreement is as useful as support.
 
 Give the requirement number, such as 2.3, or the question number, such as Q5.
 
+## Suggesting a requirement
+
+A new requirement adds work for everyone who follows the standard. A suggestion is easiest to assess when it says:
+
+- **the case** in which it is needed
+- **what would go wrong** without it
+- **how much work** it would add
+- **whether guidance or an example would be enough**
+
 ## How
 
 1. **Annotate the site** for comments on particular wording.

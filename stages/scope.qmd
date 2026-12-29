@@ -3,9 +3,9 @@
 The scope declaration sets the boundaries of the evaluation before any construct is specified. It is completed once.
 
 ::: {#s-1 .req}
-**S.1** The data to be judged should be described.
+**S.1** The data to be judged should be described, including their language.
 
-[Evidence gathered on one kind of data does not transfer automatically to another. A judge validated on single AI responses has not been validated on conversations.]{.why}
+[Evidence gathered on one kind of data does not transfer automatically to another. A judge validated on single AI responses has not been validated on conversations, and a judge validated on English has not been validated on Spanish.]{.why}
 :::
 
 ::: {#s-2 .req}

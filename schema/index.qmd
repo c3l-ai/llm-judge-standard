@@ -17,7 +17,7 @@ A metric that is ready to use can also be shared as a record. The next person lo
 
 | Section | Content | Requirements | Planned | Complete |
 |:--|:----|:--|:-|:-|
-| `scope` | Data, constructs, purpose, exclusions and type of judgement | S.1 to S.5 | Yes | Yes |
+| `scope` | Data and language, constructs, purpose, exclusions and type of judgement | S.1 to S.5 | Yes | Yes |
 | `construct` | Definition, context, scale, boundary cases and prompt | 1.1 to 1.5 | Yes | Yes |
 | `protocol` | Instructions, scoring, judges, settings and replication design | 3.1 to 3.3, 3.5 | Yes | Yes |
 | `plan` | Gold standard, data split, statistics and adequate agreement | 2.1 to 2.4, 3.4, 3.5 | Yes | Yes |
@@ -28,7 +28,7 @@ A metric that is ready to use can also be shared as a record. The next person lo
 
 : {tbl-colwidths="[17,40,19,11,13]"}
 
-Component versions ([6.1](../stages/stage-6.qmd#r6-1)) are stored with each component. Each field in the schema carries a description and the number of its requirement.
+Component versions ([6.1](../stages/stage-6.qmd#r6-1)) are stored with each component. Every record also has an identifier (`id`), so that other systems can refer to it before and after it is published. The [field reference](fields.qmd) lists every field with its type, description and requirement.
 
 ## What the schema checks
 
@@ -39,7 +39,19 @@ The schema checks that a record is complete and consistent. For example:
 - a design with repeated calls reports disagreement within each judge, and a design with several judges reports disagreement between them
 - a judge is not described as validated where 4.6 or 5.5 was not met, or where the record has no public address
 
-It cannot tell whether the evidence is good. A valid file is not a claim of conformance. An evaluation can also conform where its record does not fit the schema, as long as the departures are explained.
+It cannot tell whether the evidence is good. Where the schema and the text of the standard differ, the text applies. A valid file is not a claim of conformance. An evaluation can also conform where its record does not fit the schema, as long as the departures are explained.
+
+## Extra fields
+
+A system can keep its own information in a record under `extensions`, grouped by the name of the system. Software that does not recognise a group keeps it and ignores it.
+
+```json
+"extensions": {
+  "example-platform": { "runId": "run-001" }
+}
+```
+
+Fields the schema does not know are rejected everywhere else, which catches spelling mistakes.
 
 ## Checking a record
 

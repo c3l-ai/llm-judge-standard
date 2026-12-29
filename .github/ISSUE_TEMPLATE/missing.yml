@@ -12,6 +12,12 @@ body:
   - type: textarea
     id: why
     attributes:
-      label: Why does a validation need it?
+      label: In which case is it needed, and what would go wrong without it?
     validations:
       required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: How much work would it add, and would guidance or an example be enough?
+    validations:
+      required: false

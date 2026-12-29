@@ -8,7 +8,7 @@ It differs from the [cognitive engagement example](example.qmd) in two ways. The
 
 | Element | Declaration |
 |:--|:-----|
-| Data | Public comments on political articles from a news website |
+| Data and language | Public comments in English on political articles from a news website |
 | Construct | Incivility |
 | Purpose | Research on how incivility varies between topics. No comment is moderated or removed as a result. |
 | Out of scope | Whether a comment is accurate, and whether its author meant to offend. No claim is made about hate speech or misinformation. |

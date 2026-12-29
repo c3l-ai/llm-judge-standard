@@ -17,6 +17,7 @@ Comment on any of them. An example from your own work helps most.
 | Q9 | When does the wording of the prompt have to be varied? | [5.4](stages/stage-5.qmd#r5-4) |
 | Q10 | What should trigger re-assessment, and how often should an unchanged judge be checked? | [6.2](stages/stage-6.qmd#r6-2), [6.4](stages/stage-6.qmd#r6-4) |
 | Q11 | Which requirements should allow no departure? | [Conformance](stages/conformance.qmd) |
+| Q12 | Which other standards and systems should a validation record connect to? | [Annex F](front/related.qmd) |
 
 : Questions for comment {#tbl-questions}
 

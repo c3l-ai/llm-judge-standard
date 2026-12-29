@@ -1,0 +1,7 @@
+# Annex E: Field reference {.unnumbered}
+
+This annex lists every field in the [schema](index.qmd), generated from the schema itself. A dot marks a field inside a group, so `prompt.version` is the `version` field inside `prompt`.
+
+"Required" applies within the group a field belongs to. A complete record needs further fields, which are described under [What the schema checks](index.qmd#what-the-schema-checks).
+
+{{< include _fields.md >}}

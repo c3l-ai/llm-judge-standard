@@ -1,12 +1,16 @@
 {
   "$schema": "https://c3l-ai.github.io/llm-judge-standard/schema/validation-record-0.1.schema.json",
   "standardVersion": "0.1",
+  "id": "example-trust-in-government",
   "title": "Trust in government in survey answers (example with invented values)",
   "status": "complete",
   "illustrative": true,
   "location": "https://example.org/records/trust-in-government",
   "scope": {
     "data": "Answers to one open-ended question in a national survey",
+    "languages": [
+      "en"
+    ],
     "constructs": [
       "Trust in government"
     ],
@@ -251,5 +255,10 @@
       "action": "The prompt is published with those answers replaced by paraphrases."
     }
   ],
-  "judgeValidated": true
+  "judgeValidated": true,
+  "extensions": {
+    "example-platform": {
+      "runId": "run-001"
+    }
+  }
 }

@@ -10,7 +10,7 @@ One table is completed for the evaluation.
 
 | Requirement | Element | Declaration |
 |:-|:--|:-----|
-| S.1 | Data | [Answers to one open-ended question in a national survey, collected in \[month and year\]]{.ph} |
+| S.1 | Data and language | [Answers in English to one open-ended question in a national survey, collected in \[month and year\]]{.ph} |
 | S.2 | Constructs | [Trust in government]{.ph} |
 | S.3 | Purpose | [Research on how trust varies between regions. The results do not affect the people who answered.]{.ph} |
 | S.4 | Out of scope | [Trust in individual politicians, and whether an answer is factually accurate]{.ph} |

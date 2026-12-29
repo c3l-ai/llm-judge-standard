@@ -1,0 +1,63 @@
+# Annex F: Links to other standards {.unnumbered}
+
+This standard covers one question, whether an LLM judge can be trusted for a given construct and purpose. Other standards cover what surrounds it. This annex describes the ones it builds on, and the ones a validation record could connect to.
+
+## Standards this one builds on
+
+| Standard | What it covers | What is used here |
+|:--|:---|:---|
+| *Standards for Educational and Psychological Testing* [@aera2014standards] | The development, evaluation and use of tests | Validity and reliability as the basis for trusting a measurement, and the wording of requirements |
+| Guideline for documenting measurement instruments [@schmidt2020documenting] | What to report about an instrument in the social and behavioural sciences | The elements of the [measurement protocol](../stages/stage-3.qmd), extended for LLM judges |
+| TRIPOD-LLM [@gallifant2025tripod] | How to report studies that use LLMs in medicine | The use of public comments and an expert panel to revise a living document |
+| Preregistration [@nosek2018preregistration] | Fixing a study plan before the results are known | The dated protocol and plan ([3.5](../stages/stage-3.qmd#r3-5)). A planned record can serve as the registration. |
+
+: {tbl-colwidths="[30,33,37]"}
+
+## Standards it can connect to
+
+The connections below are possible with the published versions of these standards. They have not been agreed with, or adopted by, the groups that maintain them.
+
+### Human Context Protocol
+
+The [Human Context Protocol](https://github.com/loyalagents/hcp-spec) (HCP) is a draft protocol for storing what AI systems know about a person and sharing it under that person's control. An entry can hold something that a model inferred, such as a learner's level of engagement. A model that makes such an inference is acting as a judge.
+
+| | |
+|:--|:----|
+| What HCP records | The model and its version, what the inference was drawn from, and a confidence of high, medium or low |
+| What it leaves open | Whether the model has been shown to recognise that construct. The confidence is the model's own estimate, and HCP does not treat values from different models as comparable. |
+| Where a record fits | HCP allows new types of evidence, identified by a web address. An entry could carry the address of the validation record for the judge that produced it. |
+| What to check | The model version, construct, data and language in the entry fall within the scope of the record |
+
+: {tbl-colwidths="[25,75]"}
+
+This description refers to [HCP version 2, draft 3](https://github.com/loyalagents/hcp-spec/tree/2.0-draft-3). In that draft, software keeps an unfamiliar type of evidence without interpreting it, so the link would inform a reader and would not change how the entry is treated.
+
+### HR Open Standards
+
+[HR Open Standards](https://www.hropenstandards.org/standards) defines formats for exchanging data between human resources systems, including the results of assessments. A score in such a report may have been produced by an LLM judge, for example from an interview answer or a writing task.
+
+| | |
+|:--|:----|
+| What a report records | The score, whether the person passed, and the version and date of the test |
+| What it leaves open | How the score was validated. There is no dedicated field for that evidence. |
+| Where a record fits | A result can carry an attachment, which could link to the validation record |
+| What to check | The purpose of the assessment falls within the scope of the record. A judge validated for research has not been validated for decisions about people. |
+
+: {tbl-colwidths="[25,75]"}
+
+This description refers to the 4.6 candidate release.
+
+## Connecting another system
+
+Any system that stores or passes on the output of an LLM judge can link to a validation record. Four pieces of information are enough for a reader to tell whether the evidence applies:
+
+1. the address of the record (`location`), or its identifier (`id`) where it is not yet public
+2. the construct that was judged
+3. the model version and prompt version that produced the judgement
+4. the version of this standard that the record follows
+
+A link shows that evidence exists. Whether the judge was validated is stated in the record itself, in `judgeValidated`, together with any departures.
+
+Information that a system needs for its own use can be kept in the record under [`extensions`](../schema/index.qmd#extra-fields).
+
+Which other standards belong here is an [open question](../open-questions.qmd). [open question]{.open-tag}

@@ -64,6 +64,8 @@ book:
         - templates/example.qmd
         - templates/example-incivility.qmd
         - schema/index.qmd
+        - schema/fields.qmd
+        - front/related.qmd
     - part: "Background"
       chapters:
         - paper/index.qmd

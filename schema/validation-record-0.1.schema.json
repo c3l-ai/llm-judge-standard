@@ -13,6 +13,11 @@
       "const": "0.1",
       "description": "Version of the standard that the record follows."
     },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Identifier of the record. It is unique and stays the same when the record moves from planned to complete, so that other systems can refer to it."
+    },
     "title": {
       "type": "string",
       "minLength": 1,
@@ -54,6 +59,18 @@
           "type": "string",
           "minLength": 1,
           "description": "Data to be judged.",
+          "$comment": "Requirement S.1"
+        },
+        "languages": {
+          "type": "array",
+          "description": "Languages of the data, as BCP 47 tags such as en, en-AU or es.",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{1,8})*$",
+            "description": "One language tag."
+          },
+          "uniqueItems": true,
+          "minItems": 1,
           "$comment": "Requirement S.1"
         },
         "constructs": {
@@ -100,6 +117,7 @@
       },
       "required": [
         "data",
+        "languages",
         "constructs",
         "purpose",
         "effectOnPeople",
@@ -826,10 +844,21 @@
       "type": "boolean",
       "description": "Whether the judge is described as validated for this construct and scope. False where requirement 4.6 or 5.5 was not met.",
       "$comment": "Requirement V.4"
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Extra fields for one system or project, grouped under its name, such as signalslab. Software that does not recognise a group keeps it and ignores it.",
+      "propertyNames": {
+        "pattern": "^[a-z0-9][a-z0-9._-]*$"
+      },
+      "additionalProperties": {
+        "type": "object"
+      }
     }
   },
   "required": [
     "standardVersion",
+    "id",
     "title",
     "status",
     "scope",
